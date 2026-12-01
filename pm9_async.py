@@ -38,16 +38,17 @@ LABELS = ["kickboard", "balance_board", "skateboard", "bicycle", "wheelchair",
           "person", "stroller", "suitcase", "folding_cart"]
 
 # ── 판정 등급 (BGR 색) ─────────────────────────────────────────────
-DANGER, CHECK, SAFE, NORMAL = "DANGER", "CHECK", "SAFE", "NORMAL"
-COLOR = {DANGER: (0, 0, 255), CHECK: (0, 0, 255), SAFE: (0, 180, 0), NORMAL: (160, 160, 160)}
-RANK = {DANGER: 3, CHECK: 2, SAFE: 1, NORMAL: 0}
+# DANGER=위험(빨강 실선) / CHECK=확인 필요(빨강 점선) / ALLOWED=조건부 허용(초록, 2차 분류 결과로만) / NORMAL=정상(회색)
+DANGER, CHECK, ALLOWED, NORMAL = "DANGER", "CHECK", "ALLOWED", "NORMAL"
+COLOR = {DANGER: (0, 0, 255), CHECK: (0, 0, 255), ALLOWED: (0, 180, 0), NORMAL: (160, 160, 160)}
+RANK = {DANGER: 3, CHECK: 2, ALLOWED: 1, NORMAL: 0}
 
 # 기획서 판정표 (자전거는 아래 judge()에서 요일·2단계 분류로 결정)
 RULE = {
     "kickboard": DANGER,
     "balance_board": DANGER,
     "skateboard": CHECK,
-    "wheelchair": SAFE,
+    "wheelchair": NORMAL,     # 항상 허용 (전동휠체어 포함)
     "person": NORMAL,
     "stroller": NORMAL,
     "suitcase": NORMAL,
@@ -161,7 +162,7 @@ class PMVisualizer:
         if p >= EBIKE_THRESHOLD:
             return DANGER, f"e-bike {p:.2f}"    # 주말이라도 전기자전거는 금지
         if p <= 1 - EBIKE_THRESHOLD:
-            return SAFE, f"bicycle {1 - p:.2f}"  # 주말 일반 자전거는 허용
+            return ALLOWED, f"bicycle {1 - p:.2f}"  # 2차: 일반 자전거 + 허용 시간 → 조건부 허용
         return CHECK, f"bicycle? {p:.2f}"       # 애매하면 역무원 확인
 
     @staticmethod
