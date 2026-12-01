@@ -250,6 +250,30 @@ class PMVisualizer:
             cv2.line(img, (x1, y), (x1, min(y + dash, y2)), color, t)
             cv2.line(img, (x2, y), (x2, min(y + dash, y2)), color, t)
 
+
+    # 같은 물체를 두 이름으로 잡은 경우 정리 (예: 휠체어 하나를 휠체어+밸런스보드로 동시에 탐지)
+    # - 두 박스가 거의 같은 자리(IoU >= 0.6)이고
+    # - '허용 기기'(휠체어·유모차, 또는 자전거) 쪽 확신도가 더 높을 때만 위험 기기 박스를 지운다.
+    # 진짜 킥보드는 다른 자리에 있거나 확신도가 더 높으므로 그대로 남는다 (위험 우선 원칙 유지).
+    SUPPRESS = {"kickboard": ("wheelchair", "stroller", "bicycle"),
+                "balance_board": ("wheelchair", "stroller"),
+                "skateboard": ("wheelchair", "stroller", "bicycle", "suitcase")}
+    SUPPRESS_IOU = 0.6
+
+    def _suppress_overlaps(self, dets):
+        keep = []
+        for i, (name, conf, box) in enumerate(dets):
+            hosts = self.SUPPRESS.get(name)
+            drop = False
+            if hosts:
+                for j, (n2, c2, b2) in enumerate(dets):
+                    if j != i and n2 in hosts and c2 > conf and VoteTracker._iou(box, b2) >= self.SUPPRESS_IOU:
+                        drop = True
+                        break
+            if not drop:
+                keep.append((name, conf, box))
+        return keep
+
     def visualize(self, image, results):
         out = image.copy()
         H, W = out.shape[:2]
@@ -260,6 +284,7 @@ class PMVisualizer:
             x1, y1, x2, y2 = max(0, x1), max(0, y1), min(W - 1, x2), min(H - 1, y2)
             name = LABELS[det.class_id] if det.class_id < len(LABELS) else str(det.class_id)
             dets.append((name, det.confidence, (x1, y1, x2, y2)))
+        dets = self._suppress_overlaps(dets)
         # 사람은 투표 대상이 아님(항상 정상). 기기만 추적·투표한다.
         dev = [d for d in dets if d[0] != "person"]
         ids = self.tracker.update([d[2] for d in dev])
