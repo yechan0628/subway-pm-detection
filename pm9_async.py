@@ -22,6 +22,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
+from collections import deque
 
 DX_APP_PY = os.environ.get(
     "DX_APP_PY",
@@ -29,6 +30,8 @@ DX_APP_PY = os.environ.get(
 )
 sys.path.insert(0, DX_APP_PY)
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import alert  # noqa: E402  (같은 폴더의 alert.py)
 from common.base import IDetectionFactory
 from common.processors import LetterboxPreprocessor, YOLOv8Postprocessor
 from common.runner import AsyncRunner, parse_common_args
@@ -142,11 +145,70 @@ class BikeCalendar:
         return res
 
 
+class VoteTracker:
+    """프레임 투표(기획서 규칙 2): 같은 물체를 IoU로 이어 붙이고(추적),
+    최근 N프레임 중 M프레임 이상 같은 판정이 나와야 그 판정을 '확정'한다."""
+
+    def __init__(self, n=7, m=5, iou_th=0.3, max_miss=5):
+        self.n, self.m, self.iou_th, self.max_miss = n, m, iou_th, max_miss
+        self.tracks = {}          # id -> dict(box, hist, miss, confirmed, alerted, ebike)
+        self.next_id = 1
+
+    @staticmethod
+    def _iou(a, b):
+        ix = max(0, min(a[2], b[2]) - max(a[0], b[0])); iy = max(0, min(a[3], b[3]) - max(a[1], b[1]))
+        inter = ix * iy
+        ua = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - inter
+        return inter / ua if ua > 0 else 0.0
+
+    def update(self, boxes):
+        """boxes: 이번 프레임의 기기 박스 목록 → 각 박스에 붙은 track id 목록."""
+        ids = [None] * len(boxes)
+        pairs = sorted(((self._iou(b, t["box"]), i, tid) for i, b in enumerate(boxes)
+                        for tid, t in self.tracks.items()), reverse=True)
+        used_t, used_b = set(), set()
+        for iou, i, tid in pairs:
+            if iou < self.iou_th:
+                break
+            if i in used_b or tid in used_t:
+                continue
+            ids[i] = tid; used_b.add(i); used_t.add(tid)
+        for i, b in enumerate(boxes):
+            if ids[i] is None:
+                tid = self.next_id; self.next_id += 1
+                self.tracks[tid] = {"box": b, "hist": deque(maxlen=self.n), "miss": 0,
+                                    "confirmed": None, "alerted": set(), "ebike": None}
+                ids[i] = tid
+            self.tracks[ids[i]]["box"] = b
+            self.tracks[ids[i]]["miss"] = 0
+        for tid in list(self.tracks):
+            if tid not in ids:
+                self.tracks[tid]["miss"] += 1
+                if self.tracks[tid]["miss"] > self.max_miss:
+                    del self.tracks[tid]
+        return ids
+
+    def vote(self, tid, level):
+        """이번 프레임 판정을 넣고, 확정 판정(없으면 None)과 득표 수를 돌려준다."""
+        t = self.tracks[tid]
+        t["hist"].append(level)
+        for lv in (DANGER, CHECK, ALLOWED, NORMAL):        # 심각한 판정부터 (위험 우선)
+            if sum(1 for h in t["hist"] if h == lv) >= self.m:
+                t["confirmed"] = lv
+                return lv, self.m
+        best = max((DANGER, CHECK, ALLOWED, NORMAL), key=lambda lv: sum(1 for h in t["hist"] if h == lv))
+        return t["confirmed"], sum(1 for h in t["hist"] if h == best)
+
+
 class PMVisualizer:
     """박스마다 판정을 붙여 그린다. 화면 위에 최종 판정(가장 높은 등급)을 표시."""
 
-    def __init__(self, calendar):
+    def __init__(self, calendar, vote_cfg=None):
         self.cal = calendar
+        v = vote_cfg or {}
+        self.tracker = VoteTracker(v.get("N", 7), v.get("M", 5), v.get("iou", 0.2), v.get("max_miss", 15))
+        self.cooldown = v.get("cooldown_sec", 30)   # 같은 기기 종류·같은 판정 알림은 이 시간 안에 다시 보내지 않음
+        self._last_alert = {}
         self.ebike = EbikeClassifier(HERE / "ebike_cls.onnx")
         self._last_t = None      # 직전 프레임을 그린 시각
         self._fps = 0.0          # 화면에 표시할 FPS (지수이동평균)
@@ -192,19 +254,42 @@ class PMVisualizer:
         out = image.copy()
         H, W = out.shape[:2]
         worst = NORMAL
+        dets = []
         for det in results:
             x1, y1, x2, y2 = [int(v) for v in det.box]
             x1, y1, x2, y2 = max(0, x1), max(0, y1), min(W - 1, x2), min(H - 1, y2)
             name = LABELS[det.class_id] if det.class_id < len(LABELS) else str(det.class_id)
+            dets.append((name, det.confidence, (x1, y1, x2, y2)))
+        # 사람은 투표 대상이 아님(항상 정상). 기기만 추적·투표한다.
+        dev = [d for d in dets if d[0] != "person"]
+        ids = self.tracker.update([d[2] for d in dev])
+        for name, conf, (x1, y1, x2, y2) in [d for d in dets if d[0] == "person"]:
+            cv2.rectangle(out, (x1, y1), (x2, y2), COLOR[NORMAL], 1)
+        for (name, conf, (x1, y1, x2, y2)), tid in zip(dev, ids):
             level, text = self.judge(name, image, (x1, y1, x2, y2))
-            if RANK[level] > RANK[worst]:
-                worst = level
-            color = COLOR[level]
-            if level == CHECK:
-                self._dashed_rect(out, (x1, y1), (x2, y2), color)
+            confirmed, votes = self.tracker.vote(tid, level)
+            if confirmed is None:      # 아직 확정 전: 얇은 회색 점선
+                self._dashed_rect(out, (x1, y1), (x2, y2), COLOR[NORMAL], 1, 6)
+                label = f"#{tid} {text} ({votes}/{self.tracker.m})"
+                color = COLOR[NORMAL]
             else:
-                cv2.rectangle(out, (x1, y1), (x2, y2), color, 2)
-            label = f"{text} {det.confidence:.2f} [{level}]" if name == text else f"{text} [{level}]"
+                if RANK[confirmed] > RANK[worst]:
+                    worst = confirmed
+                color = COLOR[confirmed]
+                if confirmed == CHECK:
+                    self._dashed_rect(out, (x1, y1), (x2, y2), color)
+                else:
+                    cv2.rectangle(out, (x1, y1), (x2, y2), color, 2)
+                label = f"#{tid} {text} {conf:.2f} [{confirmed}]"
+                t = self.tracker.tracks[tid]
+                if confirmed in (DANGER, CHECK) and confirmed not in t["alerted"]:
+                    t["alerted"].add(confirmed)      # 같은 물체·같은 판정은 한 번만
+                    key = (name, confirmed); now = time.time()
+                    if now - self._last_alert.get(key, 0) >= self.cooldown:   # 같은 종류 알림 대기 시간
+                        self._last_alert[key] = now
+                        # 알림 연결 지점: 실제 전송은 alert.py (텔레그램/디스코드는 alert.env 로 선택)
+                        alert.notify(confirmed, text, tid, f"{datetime.datetime.now():%m/%d %H:%M:%S}",
+                                     image, (x1, y1, x2, y2))
             (tw, th), _ = cv2.getTextSize(label, cv2.FONT_HERSHEY_SIMPLEX, 0.5, 1)
             ly = y1 - 6 if y1 - 6 > th else y1 + th + 6
             cv2.rectangle(out, (x1, ly - th - 4), (x1 + tw + 4, ly + 2), color, cv2.FILLED)
@@ -235,7 +320,7 @@ class PMFactory(IDetectionFactory):
         return YOLOv8Postprocessor(input_width, input_height, self.config)
 
     def create_visualizer(self):
-        return PMVisualizer(self.cal)
+        return PMVisualizer(self.cal, self.config.get("vote"))
 
     def get_model_name(self):
         return "pm9_yolo11n"
