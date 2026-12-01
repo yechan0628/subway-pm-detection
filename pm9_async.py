@@ -207,7 +207,8 @@ class PMVisualizer:
         self.cal = calendar
         v = vote_cfg or {}
         self.tracker = VoteTracker(v.get("N", 7), v.get("M", 5), v.get("iou", 0.2), v.get("max_miss", 15))
-        self.cooldown = v.get("cooldown_sec", 30)   # 같은 기기 종류·같은 판정 알림은 이 시간 안에 다시 보내지 않음
+        self.cooldown = v.get("cooldown_sec", 30)
+        self.edge = v.get("edge_margin", 0.02)    # 화면 테두리에 닿은(잘려 보이는) 박스는 판정 보류   # 같은 기기 종류·같은 판정 알림은 이 시간 안에 다시 보내지 않음
         self._last_alert = {}
         self.ebike = EbikeClassifier(HERE / "ebike_cls.onnx")
         self._last_t = None      # 직전 프레임을 그린 시각
@@ -291,11 +292,20 @@ class PMVisualizer:
         for name, conf, (x1, y1, x2, y2) in [d for d in dets if d[0] == "person"]:
             cv2.rectangle(out, (x1, y1), (x2, y2), COLOR[NORMAL], 1)
         for (name, conf, (x1, y1, x2, y2)), tid in zip(dev, ids):
-            level, text = self.judge(name, image, (x1, y1, x2, y2))
-            confirmed, votes = self.tracker.vote(tid, level)
+            mx, my = self.edge * W, self.edge * H
+            # 아래쪽은 제외: 다가오는 사람의 발밑·끌고 오는 기기는 아래 끝에 걸치기 쉬움
+            at_edge = self.edge > 0 and (x1 <= mx or y1 <= my or x2 >= W - 1 - mx)
+            t = self.tracker.tracks[tid]
+            if at_edge:
+                # 잘려 보이는 물체: 이번 프레임은 투표하지 않고, 이미 확정된 판정이 있으면 그대로 보여 준다
+                level, text = (t["confirmed"] or NORMAL), name
+                confirmed, votes = t["confirmed"], sum(1 for _ in t["hist"])
+            else:
+                level, text = self.judge(name, image, (x1, y1, x2, y2))
+                confirmed, votes = self.tracker.vote(tid, level)
             if confirmed is None:      # 아직 확정 전: 얇은 회색 점선
                 self._dashed_rect(out, (x1, y1), (x2, y2), COLOR[NORMAL], 1, 6)
-                label = f"#{tid} {text} ({votes}/{self.tracker.m})"
+                label = f"#{tid} {text} ({'edge' if at_edge else str(votes) + '/' + str(self.tracker.m)})"
                 color = COLOR[NORMAL]
             else:
                 if RANK[confirmed] > RANK[worst]:
