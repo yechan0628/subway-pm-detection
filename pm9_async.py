@@ -148,6 +148,19 @@ class PMVisualizer:
     def __init__(self, calendar):
         self.cal = calendar
         self.ebike = EbikeClassifier(HERE / "ebike_cls.onnx")
+        self._last_t = None      # 직전 프레임을 그린 시각
+        self._fps = 0.0          # 화면에 표시할 FPS (지수이동평균)
+
+    def _tick_fps(self):
+        """화면에 실제로 그려지는 프레임 속도 = 전체 파이프라인(읽기~추론~판정~그리기) 처리량."""
+        now = time.perf_counter()
+        if self._last_t is not None:
+            dt = now - self._last_t
+            if dt > 0:
+                inst = 1.0 / dt
+                self._fps = inst if self._fps == 0 else 0.9 * self._fps + 0.1 * inst
+        self._last_t = now
+        return self._fps
 
     def judge(self, name, image, box):
         if name != "bicycle":
@@ -200,6 +213,11 @@ class PMVisualizer:
         banner = f"{worst}  ({self.cal.status()[1]})"
         cv2.rectangle(out, (0, 0), (W, 34), COLOR[worst], cv2.FILLED)
         cv2.putText(out, banner, (10, 25), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (255, 255, 255), 2)
+        # 오른쪽 위 실시간 FPS (발표 요구사항: FPS 표시 필수)
+        fps_txt = f"FPS {self._tick_fps():5.1f} | NPU DX-M1"
+        (fw, fh), _ = cv2.getTextSize(fps_txt, cv2.FONT_HERSHEY_SIMPLEX, 0.7, 2)
+        cv2.rectangle(out, (W - fw - 16, 0), (W, 34), (0, 0, 0), cv2.FILLED)
+        cv2.putText(out, fps_txt, (W - fw - 8, 25), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 255), 2)
         return out
 
 
