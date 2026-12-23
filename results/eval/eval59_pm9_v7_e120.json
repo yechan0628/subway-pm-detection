@@ -1,0 +1,530 @@
+{
+ "model": "~/pm_train/pm9_v7_e120/weights/best.pt",
+ "day": "weekday",
+ "conf": 0.55,
+ "vote": {
+  "N": 12,
+  "M": 8,
+  "iou": 0.2,
+  "max_miss": 15,
+  "cooldown_sec": 30,
+  "edge_margin": 0.02
+ },
+ "pm_alert_rate": 0.967741935483871,
+ "false_alarms": 0,
+ "false_alarm_videos": 0,
+ "rows": [
+  {
+   "video": "balance_3066434",
+   "class": "balance",
+   "rate": 99.45652173913044,
+   "alerts": [
+    [
+     "DANGER",
+     "balance_board"
+    ]
+   ]
+  },
+  {
+   "video": "balance_32305074",
+   "class": "balance",
+   "rate": 0.0,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "balance_32305078",
+   "class": "balance",
+   "rate": 0.0,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "balance_992591",
+   "class": "balance",
+   "rate": 68.56060606060606,
+   "alerts": [
+    [
+     "DANGER",
+     "balance_board"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_12934069",
+   "class": "bicycle",
+   "rate": 52.72727272727273,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_13433103",
+   "class": "bicycle",
+   "rate": 95.83333333333333,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_5913742",
+   "class": "bicycle",
+   "rate": 39.053254437869825,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_5920997",
+   "class": "bicycle",
+   "rate": 100.0,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_5924220",
+   "class": "bicycle",
+   "rate": 85.1063829787234,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_7706015",
+   "class": "bicycle",
+   "rate": 79.06976744186046,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_7706166",
+   "class": "bicycle",
+   "rate": 75.3012048192771,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "bicycle_9354157",
+   "class": "bicycle",
+   "rate": 86.90176322418137,
+   "alerts": [
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_12124747",
+   "class": "kickboard",
+   "rate": 61.37931034482759,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_12124754",
+   "class": "kickboard",
+   "rate": 57.534246575342465,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_17595049",
+   "class": "kickboard",
+   "rate": 16.643356643356643,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ],
+    [
+     "DANGER",
+     "bicycle"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_4265040",
+   "class": "kickboard",
+   "rate": 73.92156862745098,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_4605499",
+   "class": "kickboard",
+   "rate": 60.379464285714285,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_4605500",
+   "class": "kickboard",
+   "rate": 82.62910798122066,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_4824820",
+   "class": "kickboard",
+   "rate": 56.872037914691944,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_5104200",
+   "class": "kickboard",
+   "rate": 75.95238095238095,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ],
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "kickboard_8992905",
+   "class": "kickboard",
+   "rate": 44.72843450479233,
+   "alerts": [
+    [
+     "DANGER",
+     "kickboard"
+    ]
+   ]
+  },
+  {
+   "video": "none_30767040",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_33918566",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_34013127",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_34573860",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_34901487",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_5450594",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_5977050",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_6145962",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_6422002",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "none_6534422",
+   "class": "none",
+   "rate": null,
+   "alerts": []
+  },
+  {
+   "video": "skateboard_4824362",
+   "class": "skateboard",
+   "rate": 83.28173374613003,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_5155121",
+   "class": "skateboard",
+   "rate": 96.35258358662614,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_5561276",
+   "class": "skateboard",
+   "rate": 37.90760869565217,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_7334717",
+   "class": "skateboard",
+   "rate": 0.0,
+   "alerts": []
+  },
+  {
+   "video": "skateboard_7644961",
+   "class": "skateboard",
+   "rate": 98.7012987012987,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_7645695",
+   "class": "skateboard",
+   "rate": 100.0,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_7934973",
+   "class": "skateboard",
+   "rate": 31.568627450980394,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_7935252",
+   "class": "skateboard",
+   "rate": 77.04545454545455,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_8401759",
+   "class": "skateboard",
+   "rate": 66.7910447761194,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "skateboard_8538234",
+   "class": "skateboard",
+   "rate": 55.357142857142854,
+   "alerts": [
+    [
+     "CHECK",
+     "skateboard"
+    ]
+   ]
+  },
+  {
+   "video": "stroller_5962997",
+   "class": "stroller",
+   "rate": 54.041916167664674,
+   "alerts": []
+  },
+  {
+   "video": "stroller_6386608",
+   "class": "stroller",
+   "rate": 95.0,
+   "alerts": []
+  },
+  {
+   "video": "stroller_6386634",
+   "class": "stroller",
+   "rate": 92.91666666666667,
+   "alerts": []
+  },
+  {
+   "video": "stroller_6392111",
+   "class": "stroller",
+   "rate": 100.0,
+   "alerts": []
+  },
+  {
+   "video": "stroller_6849018",
+   "class": "stroller",
+   "rate": 100.0,
+   "alerts": []
+  },
+  {
+   "video": "suitcase_38296540",
+   "class": "suitcase",
+   "rate": 57.92811839323467,
+   "alerts": []
+  },
+  {
+   "video": "suitcase_38342155",
+   "class": "suitcase",
+   "rate": 51.111111111111114,
+   "alerts": []
+  },
+  {
+   "video": "suitcase_7423648",
+   "class": "suitcase",
+   "rate": 38.622754491017965,
+   "alerts": []
+  },
+  {
+   "video": "suitcase_7431858",
+   "class": "suitcase",
+   "rate": 68.84422110552764,
+   "alerts": []
+  },
+  {
+   "video": "suitcase_7820808",
+   "class": "suitcase",
+   "rate": 21.299638989169676,
+   "alerts": []
+  },
+  {
+   "video": "suitcase_7820810",
+   "class": "suitcase",
+   "rate": 24.12327311370882,
+   "alerts": []
+  },
+  {
+   "video": "suitcase_8197730",
+   "class": "suitcase",
+   "rate": 100.0,
+   "alerts": []
+  },
+  {
+   "video": "wheelchair_8132005",
+   "class": "wheelchair",
+   "rate": 100.0,
+   "alerts": []
+  },
+  {
+   "video": "wheelchair_8133093",
+   "class": "wheelchair",
+   "rate": 24.923076923076923,
+   "alerts": []
+  },
+  {
+   "video": "wheelchair_8400690",
+   "class": "wheelchair",
+   "rate": 100.0,
+   "alerts": []
+  },
+  {
+   "video": "wheelchair_8400697",
+   "class": "wheelchair",
+   "rate": 100.0,
+   "alerts": []
+  },
+  {
+   "video": "wheelchair_8524024",
+   "class": "wheelchair",
+   "rate": 11.450381679389313,
+   "alerts": []
+  },
+  {
+   "video": "wheelchair_8542628",
+   "class": "wheelchair",
+   "rate": 77.27272727272727,
+   "alerts": []
+  }
+ ]
+}

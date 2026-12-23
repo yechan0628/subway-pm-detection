@@ -1,0 +1,5224 @@
+[
+{
+"sheet": "kept_006.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "bicycle silhouette icon/drawing",
+"image": "train/c_bicycle_091"
+},
+{
+"sheet": "kept_007.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "one kick box covers three scooters; box each",
+"image": "train/c_electric_041"
+},
+{
+"sheet": "kept_009.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "near-duplicate of tile 20 (same teal e-bike)",
+"image": "train/c_electric_bicycle_023"
+},
+{
+"sheet": "kept_012.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "one cart box covers two carts (folded + open)",
+"image": "train/c_folding_cart_019"
+},
+{
+"sheet": "kept_012.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "one cart box covers two carts",
+"image": "train/c_folding_cart_021"
+},
+{
+"sheet": "kept_012.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "one cart box covers two platform carts",
+"image": "train/c_folding_cart_036"
+},
+{
+"sheet": "kept_016.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "one cart box covers two carts",
+"image": "train/c_folding_cart_flip_018"
+},
+{
+"sheet": "kept_017.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "one kick box covers two scooters",
+"image": "train/c_kick_028"
+},
+{
+"sheet": "kept_017.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "one kick box covers two scooters",
+"image": "train/c_kick_039"
+},
+{
+"sheet": "kept_017.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "one kick box covers two scooters",
+"image": "train/c_kick_048"
+},
+{
+"sheet": "kept_017.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "one kick box covers two scooters",
+"image": "train/c_kick_050"
+},
+{
+"sheet": "kept_018.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "one kick box covers two scooters",
+"image": "train/c_kick_054"
+},
+{
+"sheet": "kept_018.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "one kick box covers two scooters (folded + open)",
+"image": "train/c_kick_069"
+},
+{
+"sheet": "kept_021.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "spurious tiny box on thumbnail icon at top-left",
+"image": "train/c_stroller_079"
+},
+{
+"sheet": "kept_022.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "near-duplicate of tile 16 (same suitcase, orange bg)",
+"image": "train/c_suitcase_023"
+},
+{
+"sheet": "kept_024.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "suitcase box covers only right half of suitcase",
+"image": "train/c_suitcase_063"
+},
+{
+"sheet": "kept_024.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "one box covers two stacked suitcases on right",
+"image": "train/c_suitcase_075"
+},
+{
+"sheet": "kept_026.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "one box covers two stacked suitcases on left",
+"image": "train/c_suitcase_flip_045"
+},
+{
+"sheet": "kept_029.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "laptop scene; only tiny bicycle at corner",
+"image": "train/m_coco_02412"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "cat on car; bicycle barely visible at edge",
+"image": "train/m_coco_02425"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "bedroom; bicycle only partial in corner",
+"image": "train/m_coco_02442"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "cat close-up; bicycle tire fragment only",
+"image": "train/m_coco_02454"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "cat on laptop; bicycle barely visible",
+"image": "train/m_coco_02464"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "pizza scene; tiny bicycle at corner",
+"image": "train/m_coco_02466"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "old printed illustration, not a photo",
+"image": "train/m_coco_02469"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "bottle on motorcycle; tiny bicycle boxes",
+"image": "train/m_coco_02470"
+},
+{
+"sheet": "kept_030.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "bicycle sign pictogram labeled as bicycle",
+"image": "train/m_coco_02475"
+},
+{
+"sheet": "kept_031.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "two-photo collage with tiny objects",
+"image": "train/m_coco_02513"
+},
+{
+"sheet": "kept_031.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "overlapping bicycle boxes on scooter",
+"image": "train/m_coco_02518"
+},
+{
+"sheet": "kept_031.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "cake decoration labeled as bicycle",
+"image": "train/m_coco_02534"
+},
+{
+"sheet": "kept_031.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "bicycle sign in mirror labeled as bicycle",
+"image": "train/m_coco_02535"
+},
+{
+"sheet": "kept_031.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "no-bicycle-parking sign pictogram labeled bicycle",
+"image": "train/m_coco_02546"
+},
+{
+"sheet": "kept_032.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "cluttered desk; bicycle only partial at corner",
+"image": "train/m_coco_02606"
+},
+{
+"sheet": "kept_032.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "second bicycle box on table items, not a bicycle",
+"image": "train/m_coco_02621"
+},
+{
+"sheet": "kept_033.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "messy room; tiny unreadable bicycle",
+"image": "train/m_coco_02637"
+},
+{
+"sheet": "kept_033.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "bikes on bus roof, adjacent/overlapping bicycle boxes",
+"image": "train/m_coco_02653"
+},
+{
+"sheet": "kept_033.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "food counter; small bicycle in window",
+"image": "train/m_coco_02674"
+},
+{
+"sheet": "kept_033.jpg",
+"tile": 28,
+"action": "remove",
+"reason": "overlapping bicycle boxes on cargo tricycles",
+"image": "train/m_coco_02688"
+},
+{
+"sheet": "kept_033.jpg",
+"tile": 29,
+"action": "remove",
+"reason": "pizza close-up; bogus person box, bicycle unclear",
+"image": "train/m_coco_02689"
+},
+{
+"sheet": "kept_034.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "vespa scene; bicycles only fragments at edges",
+"image": "train/m_coco_02709"
+},
+{
+"sheet": "kept_034.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "book cover illustration",
+"image": "train/m_coco_02712"
+},
+{
+"sheet": "kept_034.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "road sign pictogram labeled bicycle",
+"image": "train/m_coco_02741"
+},
+{
+"sheet": "kept_035.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "phone in hand; bicycle box over whole image, no clear bicycle",
+"image": "train/m_coco_02792"
+},
+{
+"sheet": "kept_035.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "crowd with horses, many tiny overlapping boxes",
+"image": "train/m_coco_02800"
+},
+{
+"sheet": "kept_035.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "cattle scene; only tiny boxes at edge",
+"image": "train/m_coco_02805"
+},
+{
+"sheet": "kept_036.jpg",
+"tile": 1,
+"action": "remove",
+"reason": "mirror close-up; bicycle fragment at corner",
+"image": "train/m_coco_02849"
+},
+{
+"sheet": "kept_036.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "bicycle repair sign labeled as bicycle",
+"image": "train/m_coco_02858"
+},
+{
+"sheet": "kept_036.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "fridge scene; tiny bicycle at bottom edge",
+"image": "train/m_coco_02884"
+},
+{
+"sheet": "kept_037.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "one bicycle box covers several bikes ridden by kids",
+"image": "train/m_coco_02920"
+},
+{
+"sheet": "kept_037.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "room; bicycle saddle fragment only",
+"image": "train/m_coco_02925"
+},
+{
+"sheet": "kept_037.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "heavily blurred photo; bicycle unreadable",
+"image": "train/m_coco_02936"
+},
+{
+"sheet": "kept_037.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "cat and teddy; bicycle fragment only",
+"image": "train/m_coco_02948"
+},
+{
+"sheet": "kept_037.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "cat close-up with wheel fragment",
+"image": "train/m_coco_02954"
+},
+{
+"sheet": "kept_037.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "two bicycles with overlapping boxes",
+"image": "train/m_coco_02982"
+},
+{
+"sheet": "kept_038.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "bicycle box on frisbee, no bicycle",
+"image": "train/m_coco_02995"
+},
+{
+"sheet": "kept_038.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "several clearly visible suitcases have no box",
+"image": "train/m_coco_03027"
+},
+{
+"sheet": "kept_038.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "pizza/laptop scene; bicycle fragment at corner",
+"image": "train/m_coco_03051"
+},
+{
+"sheet": "kept_038.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "bathroom; tiny bicycle",
+"image": "train/m_coco_03063"
+},
+{
+"sheet": "kept_039.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "cat close-up; bicycle box on frame fragment",
+"image": "train/m_coco_03081"
+},
+{
+"sheet": "kept_039.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "many overlapping skateboard boxes on rack",
+"image": "train/m_coco_03108"
+},
+{
+"sheet": "kept_041.jpg",
+"tile": 1,
+"action": "remove",
+"reason": "same photo duplicated side by side in one image",
+"image": "train/m_coco_03193"
+},
+{
+"sheet": "kept_044.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "crowded scene with many tiny overlapping person boxes",
+"image": "train/m_coco_03388"
+},
+{
+"sheet": "kept_046.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "toy action figures, not real scene",
+"image": "train/m_coco_03514"
+},
+{
+"sheet": "kept_047.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "person in wheelchair has no wheelchair box",
+"image": "train/m_coco_03538"
+},
+{
+"sheet": "kept_048.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "crowded scene with many small overlapping boxes",
+"image": "train/m_coco_03624"
+},
+{
+"sheet": "kept_049.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "same photo duplicated side by side in one image",
+"image": "train/m_coco_03661"
+},
+{
+"sheet": "kept_049.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "bicycle box on person/background, no bicycle visible",
+"image": "train/m_coco_03671"
+},
+{
+"sheet": "kept_051.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "toy figures (clone troopers), not real scene",
+"image": "train/m_coco_03761"
+},
+{
+"sheet": "kept_051.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "meme image with large text overlay",
+"image": "train/m_coco_03775"
+},
+{
+"sheet": "kept_051.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "crowded scene with many tiny overlapping person boxes",
+"image": "train/m_coco_03798"
+},
+{
+"sheet": "kept_051.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "suitcase unlabeled (only tiny box on handle)",
+"image": "train/m_coco_03806"
+},
+{
+"sheet": "kept_051.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03807"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03808"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03809"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03813"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "bedroom scene, no relevant object",
+"image": "train/m_coco_03815"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03818"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03819"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "dog on couch, no target object",
+"image": "train/m_coco_03820"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03821"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03826"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03831"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03832"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03833"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03834"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03836"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03838"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03841"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "toy/lego figure in dark scene, irrelevant",
+"image": "train/m_coco_03844"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03845"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03848"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03851"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03856"
+},
+{
+"sheet": "kept_052.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03858"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03860"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03861"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03862"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03864"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03867"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03868"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03872"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03874"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03876"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03877"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03880"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03882"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03886"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03887"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03888"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03889"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03890"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03892"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "hotel room, no relevant object",
+"image": "train/m_coco_03894"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03895"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03896"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03900"
+},
+{
+"sheet": "kept_053.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03901"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03902"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "living room, no relevant object",
+"image": "train/m_coco_03904"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03907"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03910"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03912"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03913"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03915"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03918"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03920"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03922"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03924"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03925"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03927"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03928"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03930"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03934"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "thin strip crop, unusable image",
+"image": "train/m_coco_03936"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03937"
+},
+{
+"sheet": "kept_054.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03942"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03945"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03947"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03948"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03949"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03950"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03958"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03959"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03960"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03961"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03966"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03967"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03968"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03969"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "kitten on cloth, no relevant object",
+"image": "train/m_coco_03970"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03971"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03974"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 28,
+"action": "remove",
+"reason": "hotel bedroom, no relevant object",
+"image": "train/m_coco_03976"
+},
+{
+"sheet": "kept_055.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03977"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03979"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03982"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03985"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03986"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "bedroom, no relevant object",
+"image": "train/m_coco_03990"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03991"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03992"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03995"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_03996"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "cat and toy mouse, no relevant object",
+"image": "train/m_coco_03999"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "laptop close-up, no relevant object",
+"image": "train/m_coco_04004"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_04005"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_04006"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_coco_04008"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04480"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04482"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04483"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04486"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04487"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04490"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04491"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04492"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04493"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04494"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04495"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04496"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04497"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04498"
+},
+{
+"sheet": "kept_056.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04500"
+},
+{
+"sheet": "kept_057.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04502"
+},
+{
+"sheet": "kept_057.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04503"
+},
+{
+"sheet": "kept_057.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04504"
+},
+{
+"sheet": "kept_057.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04505"
+},
+{
+"sheet": "kept_057.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "folding cart clearly visible but has no cart box",
+"image": "train/m_coupang_cart_04507"
+},
+{
+"sheet": "kept_057.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "seated electric mobility device (wheelchair-type) has no box",
+"image": "train/m_coupang_cart_04508"
+},
+{
+"sheet": "kept_058.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "parked segways on right have no balance boxes",
+"image": "train/m_openimages_04064"
+},
+{
+"sheet": "kept_058.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "segway under left person has no balance box",
+"image": "train/m_openimages_04077"
+},
+{
+"sheet": "kept_059.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "row of parked segways unlabeled (only one boxed)",
+"image": "train/m_openimages_04127"
+},
+{
+"sheet": "kept_060.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "several riders' segways have no balance boxes",
+"image": "train/m_openimages_04185"
+},
+{
+"sheet": "kept_061.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "many tiny segway/person boxes in a crowded strip",
+"image": "train/m_openimages_04214"
+},
+{
+"sheet": "kept_061.jpg",
+"tile": 29,
+"action": "remove",
+"reason": "crowded scene with many tiny overlapping boxes",
+"image": "train/m_openimages_04240"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "middle and right riders' segways have no balance boxes",
+"image": "train/m_openimages_04255"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "four riders on segways, only one balance box",
+"image": "train/m_openimages_04278"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04282"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04289"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04291"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04295"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04296"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04299"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04300"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04301"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04304"
+},
+{
+"sheet": "kept_062.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04305"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04306"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04308"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04310"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04311"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04312"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04314"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04315"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04316"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04317"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04318"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04319"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04320"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04321"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04322"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04323"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04325"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04331"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04332"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04333"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04335"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04336"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04338"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04339"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04340"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04341"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04342"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04343"
+},
+{
+"sheet": "kept_063.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04344"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04345"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04349"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04350"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04351"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04353"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04356"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04357"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04359"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04360"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04362"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04364"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04367"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04368"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04369"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04371"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04373"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04376"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04378"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04379"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04380"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04381"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04383"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04385"
+},
+{
+"sheet": "kept_064.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04387"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04391"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04393"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04397"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "infographic with large text banner",
+"image": "train/m_openimages_04398"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04399"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04400"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04401"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04404"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04405"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "3D clipart illustration",
+"image": "train/m_openimages_04406"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04410"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04411"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04413"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04414"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04415"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04417"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04418"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04419"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04421"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04422"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04423"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04424"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04425"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04426"
+},
+{
+"sheet": "kept_065.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04429"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04432"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04433"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04434"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04435"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04437"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04440"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04443"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04445"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "statue labeled as person",
+"image": "train/m_openimages_04448"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04450"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04451"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04452"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04454"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04456"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "vintage car advertisement drawing",
+"image": "train/m_openimages_04457"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04458"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04459"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04460"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04461"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "suitcase (incl. scooter-suitcase) has no suitcase box",
+"image": "train/m_openimages_04464"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04466"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04467"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04471"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04472"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04475"
+},
+{
+"sheet": "kept_066.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04476"
+},
+{
+"sheet": "kept_067.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "suitcase clearly visible but has no suitcase box",
+"image": "train/m_openimages_04478"
+},
+{
+"sheet": "kept_067.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "text banner of mopeds",
+"image": "train/m_rf_escooter_00005"
+},
+{
+"sheet": "kept_067.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "seated 3-wheel mobility scooter labeled kick",
+"image": "train/m_rf_escooter_00010"
+},
+{
+"sheet": "kept_067.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00011"
+},
+{
+"sheet": "kept_067.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "Segway/Ninebot self-balancing scooter labeled kick, should be balance",
+"image": "train/m_rf_escooter_00029"
+},
+{
+"sheet": "kept_067.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "person boxes on scooter handlebars, no person present",
+"image": "train/m_rf_escooter_00035"
+},
+{
+"sheet": "kept_067.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "promotional banner, box covers whole image",
+"image": "train/m_rf_escooter_00040"
+},
+{
+"sheet": "kept_068.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "microcar, irrelevant",
+"image": "train/m_rf_escooter_00046"
+},
+{
+"sheet": "kept_068.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00048"
+},
+{
+"sheet": "kept_068.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00052"
+},
+{
+"sheet": "kept_068.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "seated e-bike with pedals labeled kick, ad banner",
+"image": "train/m_rf_escooter_00055"
+},
+{
+"sheet": "kept_068.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00056"
+},
+{
+"sheet": "kept_068.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00064"
+},
+{
+"sheet": "kept_069.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00087"
+},
+{
+"sheet": "kept_069.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "bicycle labeled kick",
+"image": "train/m_rf_escooter_00096"
+},
+{
+"sheet": "kept_069.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00099"
+},
+{
+"sheet": "kept_069.jpg",
+"tile": 15,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00100"
+},
+{
+"sheet": "kept_069.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00102"
+},
+{
+"sheet": "kept_069.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00115"
+},
+{
+"sheet": "kept_070.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00139"
+},
+{
+"sheet": "kept_070.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00142"
+},
+{
+"sheet": "kept_070.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00144"
+},
+{
+"sheet": "kept_070.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "person box on scooter deck, no person",
+"image": "train/m_rf_escooter_00146"
+},
+{
+"sheet": "kept_070.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00157"
+},
+{
+"sheet": "kept_070.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00162"
+},
+{
+"sheet": "kept_071.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00182"
+},
+{
+"sheet": "kept_071.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00191"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "dog on child tricycle labeled kick",
+"image": "train/m_rf_escooter_00211"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "fat-tire seated scooter (citycoco), not a kickboard",
+"image": "train/m_rf_escooter_00212"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00218"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00222"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "supermarket flyer, many tiny objects",
+"image": "train/m_rf_escooter_00223"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00226"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00227"
+},
+{
+"sheet": "kept_072.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00230"
+},
+{
+"sheet": "kept_073.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "self-balancing device under rider labeled kick, should be balance",
+"image": "train/m_rf_escooter_00247"
+},
+{
+"sheet": "kept_073.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00249"
+},
+{
+"sheet": "kept_073.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00252"
+},
+{
+"sheet": "kept_073.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00253"
+},
+{
+"sheet": "kept_073.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00264"
+},
+{
+"sheet": "kept_073.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00277"
+},
+{
+"sheet": "kept_074.jpg",
+"tile": 1,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00282"
+},
+{
+"sheet": "kept_074.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00285"
+},
+{
+"sheet": "kept_074.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00286"
+},
+{
+"sheet": "kept_074.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00292"
+},
+{
+"sheet": "kept_074.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00303"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 1,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00316"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00324"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00327"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00328"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00330"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00337"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "folding e-bike labeled kick, should be bicycle",
+"image": "train/m_rf_escooter_00341"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 28,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00352"
+},
+{
+"sheet": "kept_075.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "small stray kick box at bottom-left",
+"image": "train/m_rf_escooter_00354"
+},
+{
+"sheet": "kept_076.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00366"
+},
+{
+"sheet": "kept_076.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00382"
+},
+{
+"sheet": "kept_076.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00386"
+},
+{
+"sheet": "kept_076.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00392"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00394"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00395"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00396"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00399"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00401"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00402"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00403"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 15,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00409"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00410"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00414"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00417"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00420"
+},
+{
+"sheet": "kept_077.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00430"
+},
+{
+"sheet": "kept_078.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "hoverboard and drift trike labeled kick (hoverboard should be balance)",
+"image": "train/m_rf_escooter_00435"
+},
+{
+"sheet": "kept_078.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "seated mobility tricycle labeled kick",
+"image": "train/m_rf_escooter_00441"
+},
+{
+"sheet": "kept_078.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "seated folding mobility scooter labeled kick",
+"image": "train/m_rf_escooter_00443"
+},
+{
+"sheet": "kept_078.jpg",
+"tile": 15,
+"action": "remove",
+"reason": "moped/seated motor scooter wrongly labeled kick",
+"image": "train/m_rf_escooter_00449"
+},
+{
+"sheet": "kept_078.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00454"
+},
+{
+"sheet": "kept_078.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "moped/motor scooter (not a kickboard), irrelevant",
+"image": "train/m_rf_escooter_00459"
+},
+{
+"sheet": "kept_079.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "drawing/illustration, not a photo",
+"image": "train/m_rf_escooter_00485"
+},
+{
+"sheet": "kept_079.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "seated motor scooter (moped) labeled kick, text banner",
+"image": "train/m_rf_escooter_00498"
+},
+{
+"sheet": "kept_079.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "graphic banner with moped, not useful",
+"image": "train/m_rf_escooter_00501"
+},
+{
+"sheet": "kept_080.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "motor scooter (moped) labeled kick",
+"image": "train/m_rf_escooter_00522"
+},
+{
+"sheet": "kept_080.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "motor scooter (moped) labeled kick",
+"image": "train/m_rf_escooter_00545"
+},
+{
+"sheet": "kept_080.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "seated e-scooter labeled bicycle; should be kick",
+"image": "train/m_rf_escooter_00537"
+},
+{
+"sheet": "kept_081.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "text banner/thumbnail with mopeds",
+"image": "train/m_rf_escooter_00563"
+},
+{
+"sheet": "kept_081.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "motor scooter (moped) labeled kick",
+"image": "train/m_rf_escooter_00564"
+},
+{
+"sheet": "kept_081.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "advertisement flyer with many tiny objects",
+"image": "train/m_rf_escooter_00576"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "near-duplicate of tile 2",
+"image": "train/m_rf_mobility_01497"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "near-duplicate of tile 15",
+"image": "train/m_rf_mobility_01482"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01469"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01472"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01474"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01479"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01494"
+},
+{
+"sheet": "kept_082.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "person box placed on bollard/chain post, not a person",
+"image": "train/m_rf_mobility_01490"
+},
+{
+"sheet": "kept_083.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01504"
+},
+{
+"sheet": "kept_083.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01507"
+},
+{
+"sheet": "kept_083.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01540"
+},
+{
+"sheet": "kept_084.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01541"
+},
+{
+"sheet": "kept_084.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01561"
+},
+{
+"sheet": "kept_084.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate of tile 20",
+"image": "train/m_rf_mobility_01572"
+},
+{
+"sheet": "kept_084.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 4",
+"image": "train/m_rf_mobility_01545"
+},
+{
+"sheet": "kept_085.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "drawing/illustration",
+"image": "train/m_rf_mobility_01594"
+},
+{
+"sheet": "kept_085.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "near-duplicate of tile 2",
+"image": "train/m_rf_mobility_01590"
+},
+{
+"sheet": "kept_085.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01592"
+},
+{
+"sheet": "kept_086.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate of tile 20",
+"image": "train/m_rf_mobility_01654"
+},
+{
+"sheet": "kept_088.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "near-duplicate of tile 23",
+"image": "train/m_rf_mobility_01741"
+},
+{
+"sheet": "kept_088.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "person boxes on mural silhouettes, not real people",
+"image": "train/m_rf_mobility_01744"
+},
+{
+"sheet": "kept_089.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "near-duplicate of tile 16",
+"image": "train/m_rf_mobility_01765"
+},
+{
+"sheet": "kept_089.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_01763"
+},
+{
+"sheet": "kept_090.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "near-duplicate of tile 18",
+"image": "train/m_rf_mobility_01810"
+},
+{
+"sheet": "kept_091.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "person box on poster portrait, not a real person",
+"image": "train/m_rf_mobility_01865"
+},
+{
+"sheet": "kept_093.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "drawing/illustration",
+"image": "train/m_rf_mobility_01920"
+},
+{
+"sheet": "kept_093.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "near-duplicate of tile 23",
+"image": "train/m_rf_mobility_01950"
+},
+{
+"sheet": "kept_095.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_mobility_02011"
+},
+{
+"sheet": "kept_095.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "near-duplicate of tile 17",
+"image": "train/m_rf_mobility_02025"
+},
+{
+"sheet": "kept_095.jpg",
+"tile": 29,
+"action": "remove",
+"reason": "book cover / text graphic",
+"image": "train/m_rf_mobility_02042"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "near-duplicate of tile 3",
+"image": "train/m_rf_mobility_02049"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "near-duplicate of tile 4",
+"image": "train/m_rf_mobility_02068"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "advertisement banner with text/product collage",
+"image": "train/m_rf_mobility_02053"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "advertisement banner with text/product collage",
+"image": "train/m_rf_mobility_02067"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "advertisement banner with text/product collage",
+"image": "train/m_rf_mobility_02070"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02044"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02045"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02048"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02050"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02051"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02052"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02054"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02055"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02056"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02057"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02058"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02060"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02061"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02062"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02064"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02066"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02069"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02071"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02072"
+},
+{
+"sheet": "kept_096.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "rider has no person box; child riding kick scooter not boxed",
+"image": "train/m_rf_mobility_02063"
+},
+{
+"sheet": "kept_097.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "near-duplicate of tile 9",
+"image": "train/m_rf_mobility_02093"
+},
+{
+"sheet": "kept_097.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "drawing/illustration",
+"image": "train/m_rf_mobility_02102"
+},
+{
+"sheet": "kept_098.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate of tile 8",
+"image": "train/m_rf_mobility_02132"
+},
+{
+"sheet": "kept_099.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02167"
+},
+{
+"sheet": "kept_099.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02168"
+},
+{
+"sheet": "kept_099.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02181"
+},
+{
+"sheet": "kept_100.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02211"
+},
+{
+"sheet": "kept_100.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02212"
+},
+{
+"sheet": "kept_100.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02217"
+},
+{
+"sheet": "kept_100.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02218"
+},
+{
+"sheet": "kept_100.jpg",
+"tile": 28,
+"action": "remove",
+"reason": "near-duplicate of tile 27",
+"image": "train/m_rf_mobility_02242"
+},
+{
+"sheet": "kept_101.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "scooter has no wheelchair box; only person box covering whole image",
+"image": "train/m_rf_mobility_02264"
+},
+{
+"sheet": "kept_102.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "silhouette graphic, not a photo",
+"image": "train/m_rf_mobility_02307"
+},
+{
+"sheet": "kept_102.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "drawing/illustration",
+"image": "train/m_rf_mobility_02308"
+},
+{
+"sheet": "kept_102.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "red rolling suitcase not boxed",
+"image": "train/m_rf_mobility_02334"
+},
+{
+"sheet": "kept_103.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "person boxes on mural/painted silhouettes",
+"image": "train/m_rf_mobility_02373"
+},
+{
+"sheet": "kept_104.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "near-duplicate of tile 9 (same photo series)",
+"image": "train/m_rf_mobility_02390"
+},
+{
+"sheet": "kept_104.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "near-duplicate of tile 9 (same photo series)",
+"image": "train/m_rf_mobility_02400"
+},
+{
+"sheet": "kept_104.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02391"
+},
+{
+"sheet": "kept_104.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "rider/person clearly visible but no person box",
+"image": "train/m_rf_mobility_02401"
+},
+{
+"sheet": "kept_105.jpg",
+"tile": 15,
+"action": "remove",
+"reason": "near-duplicate of tile 14, very dark",
+"image": "train/m_rf_wheelchair_00621"
+},
+{
+"sheet": "kept_106.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 4",
+"image": "train/m_rf_wheelchair_00643"
+},
+{
+"sheet": "kept_106.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "near-duplicate of tile 12",
+"image": "train/m_rf_wheelchair_00656"
+},
+{
+"sheet": "kept_106.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate of tile 20",
+"image": "train/m_rf_wheelchair_00670"
+},
+{
+"sheet": "kept_106.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "near-duplicate (mirror) of tile 26",
+"image": "train/m_rf_wheelchair_00679"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 2",
+"image": "train/m_rf_wheelchair_00686"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 4",
+"image": "train/m_rf_wheelchair_00688"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 8",
+"image": "train/m_rf_wheelchair_00692"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 10",
+"image": "train/m_rf_wheelchair_00694"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 13",
+"image": "train/m_rf_wheelchair_00700"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 16",
+"image": "train/m_rf_wheelchair_00712"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 16",
+"image": "train/m_rf_wheelchair_00713"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 19",
+"image": "train/m_rf_wheelchair_00715"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 19",
+"image": "train/m_rf_wheelchair_00716"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 22",
+"image": "train/m_rf_wheelchair_00718"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 24",
+"image": "train/m_rf_wheelchair_00720"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 24",
+"image": "train/m_rf_wheelchair_00721"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 28,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 27",
+"image": "train/m_rf_wheelchair_00724"
+},
+{
+"sheet": "kept_107.jpg",
+"tile": 29,
+"action": "remove",
+"reason": "near-duplicate video frame of tile 27",
+"image": "train/m_rf_wheelchair_00725"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "near-duplicate of tile 2",
+"image": "train/m_rf_wheelchair_00729"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "near-duplicate of tile 2",
+"image": "train/m_rf_wheelchair_00730"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_00735"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "near-duplicate of tile 11",
+"image": "train/m_rf_wheelchair_00739"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate of tile 13",
+"image": "train/m_rf_wheelchair_00741"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "near-duplicate of tile 16",
+"image": "train/m_rf_wheelchair_00744"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate of tile 20",
+"image": "train/m_rf_wheelchair_00748"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "near-duplicate of tile 24",
+"image": "train/m_rf_wheelchair_00753"
+},
+{
+"sheet": "kept_108.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "near-duplicate of tile 26",
+"image": "train/m_rf_wheelchair_00755"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "near-duplicate of tile 1",
+"image": "train/m_rf_wheelchair_00761"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "near-duplicate of tile 3",
+"image": "train/m_rf_wheelchair_00767"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 3",
+"image": "train/m_rf_wheelchair_00768"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_00771"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "near-duplicate of tile 9",
+"image": "train/m_rf_wheelchair_00776"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate of tile 13",
+"image": "train/m_rf_wheelchair_00782"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "near-duplicate of tile 15",
+"image": "train/m_rf_wheelchair_00784"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "near-duplicate of tile 15",
+"image": "train/m_rf_wheelchair_00785"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "near-duplicate of tile 18",
+"image": "train/m_rf_wheelchair_00787"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "near-duplicate of tile 21",
+"image": "train/m_rf_wheelchair_00791"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "near-duplicate of tile 21",
+"image": "train/m_rf_wheelchair_00792"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "near-duplicate of tile 24",
+"image": "train/m_rf_wheelchair_00794"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 28,
+"action": "remove",
+"reason": "near-duplicate of tile 27",
+"image": "train/m_rf_wheelchair_00797"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "near-duplicate of tile 29",
+"image": "train/m_rf_wheelchair_00799"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "stroller (pram) visible but not boxed",
+"image": "train/m_rf_wheelchair_00793"
+},
+{
+"sheet": "kept_109.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "product banner with text",
+"image": "train/m_rf_wheelchair_00795"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "near-duplicate of tile 1",
+"image": "train/m_rf_wheelchair_00802"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "near-duplicate of tile 5",
+"image": "train/m_rf_wheelchair_00806"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_00808"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_00809"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "near-duplicate of tile 10",
+"image": "train/m_rf_wheelchair_00811"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate of tile 13",
+"image": "train/m_rf_wheelchair_00814"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "near-duplicate of tile 18",
+"image": "train/m_rf_wheelchair_00823"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "near-duplicate of tile 18",
+"image": "train/m_rf_wheelchair_00824"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "near-duplicate of tile 21",
+"image": "train/m_rf_wheelchair_00826"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "near-duplicate of tile 21",
+"image": "train/m_rf_wheelchair_00827"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "near-duplicate of tile 24",
+"image": "train/m_rf_wheelchair_00829"
+},
+{
+"sheet": "kept_110.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "near-duplicate of tile 29",
+"image": "train/m_rf_wheelchair_00840"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "near-duplicate of tile 3",
+"image": "train/m_rf_wheelchair_00846"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "near-duplicate of tile 5",
+"image": "train/m_rf_wheelchair_00848"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate of tile 8",
+"image": "train/m_rf_wheelchair_00851"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "near-duplicate of tile 12",
+"image": "train/m_rf_wheelchair_00857"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate of tile 12",
+"image": "train/m_rf_wheelchair_00858"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "near-duplicate of tile 15",
+"image": "train/m_rf_wheelchair_00860"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "near-duplicate of tile 17",
+"image": "train/m_rf_wheelchair_00862"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "near-duplicate of tile 17",
+"image": "train/m_rf_wheelchair_00863"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate of tile 20",
+"image": "train/m_rf_wheelchair_00865"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "near-duplicate of tile 22",
+"image": "train/m_rf_wheelchair_00867"
+},
+{
+"sheet": "kept_111.jpg",
+"tile": 28,
+"action": "remove",
+"reason": "near-duplicate of tile 27",
+"image": "train/m_rf_wheelchair_00872"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "near-duplicate of tile 1",
+"image": "train/m_rf_wheelchair_00876"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "near-duplicate of tile 3",
+"image": "train/m_rf_wheelchair_00878"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 3",
+"image": "train/m_rf_wheelchair_00879"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_00882"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_00883"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "near-duplicate of tile 10",
+"image": "train/m_rf_wheelchair_00885"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "near-duplicate of tile 10",
+"image": "train/m_rf_wheelchair_00886"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate of tile 13",
+"image": "train/m_rf_wheelchair_00888"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 15,
+"action": "remove",
+"reason": "near-duplicate of tile 13",
+"image": "train/m_rf_wheelchair_00889"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "near-duplicate of tile 16",
+"image": "train/m_rf_wheelchair_00891"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "near-duplicate of tile 19",
+"image": "train/m_rf_wheelchair_00897"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate of tile 19",
+"image": "train/m_rf_wheelchair_00898"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "near-duplicate of tile 25",
+"image": "train/m_rf_wheelchair_00908"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "stock grid collage of many small objects",
+"image": "train/m_rf_wheelchair_00909"
+},
+{
+"sheet": "kept_112.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "duplicate person boxes on same man",
+"image": "train/m_rf_wheelchair_00890"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 4",
+"image": "train/m_rf_wheelchair_00922"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "near-duplicate of tile 6",
+"image": "train/m_rf_wheelchair_00924"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "near-duplicate of tile 9",
+"image": "train/m_rf_wheelchair_00927"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "near-duplicate of tile 12",
+"image": "train/m_rf_wheelchair_00930"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 15,
+"action": "remove",
+"reason": "near-duplicate of tile 14",
+"image": "train/m_rf_wheelchair_00932"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "near-duplicate of tile 17",
+"image": "train/m_rf_wheelchair_00935"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "near-duplicate of tile 19",
+"image": "train/m_rf_wheelchair_00937"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "near-duplicate of tile 21",
+"image": "train/m_rf_wheelchair_00939"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "near-duplicate of tile 23",
+"image": "train/m_rf_wheelchair_00941"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "near-duplicate of tile 23",
+"image": "train/m_rf_wheelchair_00942"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "near-duplicate of tile 26",
+"image": "train/m_rf_wheelchair_00945"
+},
+{
+"sheet": "kept_113.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "near-duplicate of tile 29",
+"image": "train/m_rf_wheelchair_00948"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "near-duplicate of tile 1",
+"image": "train/m_rf_wheelchair_00950"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 4",
+"image": "train/m_rf_wheelchair_00961"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "near-duplicate of tile 6",
+"image": "train/m_rf_wheelchair_00963"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "near-duplicate of tile 6",
+"image": "train/m_rf_wheelchair_00964"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "near-duplicate of tile 11",
+"image": "train/m_rf_wheelchair_00968"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "near-duplicate of tile 11",
+"image": "train/m_rf_wheelchair_00969"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "near-duplicate of tile 15",
+"image": "train/m_rf_wheelchair_00978"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "near-duplicate of tile 19",
+"image": "train/m_rf_wheelchair_00985"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "near-duplicate of tile 19",
+"image": "train/m_rf_wheelchair_00986"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 23,
+"action": "remove",
+"reason": "near-duplicate of tile 22",
+"image": "train/m_rf_wheelchair_00988"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 25,
+"action": "remove",
+"reason": "near-duplicate of tile 24",
+"image": "train/m_rf_wheelchair_00993"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "near-duplicate of tile 26",
+"image": "train/m_rf_wheelchair_00995"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 29,
+"action": "remove",
+"reason": "near-duplicate of tile 28",
+"image": "train/m_rf_wheelchair_00997"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "near-duplicate of tile 28",
+"image": "train/m_rf_wheelchair_00998"
+},
+{
+"sheet": "kept_114.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "mirrored side-by-side stitched image, boxes span halves",
+"image": "train/m_rf_wheelchair_00965"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "near-duplicate of tile 2",
+"image": "train/m_rf_wheelchair_01001"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 4",
+"image": "train/m_rf_wheelchair_01003"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 8,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_01006"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate of tile 7",
+"image": "train/m_rf_wheelchair_01007"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "near-duplicate of tile 10",
+"image": "train/m_rf_wheelchair_01009"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "near-duplicate of tile 10",
+"image": "train/m_rf_wheelchair_01010"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate of tile 13",
+"image": "train/m_rf_wheelchair_01015"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "near-duplicate of tile 19",
+"image": "train/m_rf_wheelchair_01024"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "near-duplicate of tile 21",
+"image": "train/m_rf_wheelchair_01026"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "near-duplicate of tile 23",
+"image": "train/m_rf_wheelchair_01028"
+},
+{
+"sheet": "kept_115.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "near-duplicate of tile 29",
+"image": "train/m_rf_wheelchair_01038"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "near-duplicate of tile 2",
+"image": "train/m_rf_wheelchair_01041"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "near-duplicate of tile 4",
+"image": "train/m_rf_wheelchair_01043"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "near-duplicate of tile 6",
+"image": "train/m_rf_wheelchair_01047"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate of tile 8",
+"image": "train/m_rf_wheelchair_01049"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "near-duplicate of tile 11",
+"image": "train/m_rf_wheelchair_01052"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "near-duplicate of tile 11",
+"image": "train/m_rf_wheelchair_01053"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 15,
+"action": "remove",
+"reason": "near-duplicate of tile 14",
+"image": "train/m_rf_wheelchair_01058"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "near-duplicate of tile 14",
+"image": "train/m_rf_wheelchair_01059"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "near-duplicate of tile 17",
+"image": "train/m_rf_wheelchair_01064"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "near-duplicate of tile 17",
+"image": "train/m_rf_wheelchair_01065"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "near-duplicate of tile 23",
+"image": "train/m_rf_wheelchair_01071"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "near-duplicate of tile 25",
+"image": "train/m_rf_wheelchair_01073"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "near-duplicate of tile 25",
+"image": "train/m_rf_wheelchair_01074"
+},
+{
+"sheet": "kept_116.jpg",
+"tile": 29,
+"action": "remove",
+"reason": "near-duplicate of tile 28",
+"image": "train/m_rf_wheelchair_01076"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "near-duplicate of tile 5",
+"image": "train/m_rf_wheelchair_01083"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 7,
+"action": "remove",
+"reason": "near-duplicate of tile 5",
+"image": "train/m_rf_wheelchair_01084"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "near-duplicate of tile 8",
+"image": "train/m_rf_wheelchair_01086"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 10,
+"action": "remove",
+"reason": "near-duplicate of tile 8",
+"image": "train/m_rf_wheelchair_01087"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 13,
+"action": "remove",
+"reason": "near-duplicate of tile 12",
+"image": "train/m_rf_wheelchair_01090"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "near-duplicate of tile 12",
+"image": "train/m_rf_wheelchair_01091"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "near-duplicate of tile 15",
+"image": "train/m_rf_wheelchair_01093"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "near-duplicate of tile 15",
+"image": "train/m_rf_wheelchair_01094"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 20,
+"action": "remove",
+"reason": "near-duplicate of tile 19",
+"image": "train/m_rf_wheelchair_01098"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "near-duplicate of tile 21",
+"image": "train/m_rf_wheelchair_01102"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "near-duplicate of tile 25",
+"image": "train/m_rf_wheelchair_01106"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 27,
+"action": "remove",
+"reason": "near-duplicate of tile 25",
+"image": "train/m_rf_wheelchair_01107"
+},
+{
+"sheet": "kept_117.jpg",
+"tile": 30,
+"action": "remove",
+"reason": "near-duplicate of tile 29",
+"image": "train/m_rf_wheelchair_01110"
+},
+{
+"sheet": "kept_123.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "stroller on left has no box",
+"image": "train/m_rf_wheelchair_01319"
+},
+{
+"sheet": "kept_123.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "playground-equipment text banner, irrelevant",
+"image": "train/m_rf_wheelchair_01320"
+},
+{
+"sheet": "kept_123.jpg",
+"tile": 12,
+"action": "remove",
+"reason": "playground-equipment text banner, irrelevant (flipped copy)",
+"image": "train/m_rf_wheelchair_01321"
+},
+{
+"sheet": "kept_126.jpg",
+"tile": 3,
+"action": "remove",
+"reason": "text graphic banner ('5 top tips'), tiny subject",
+"image": "train/m_rf_wheelchair_01419"
+},
+{
+"sheet": "kept_126.jpg",
+"tile": 4,
+"action": "remove",
+"reason": "text graphic banner ('5 top tips'), tiny subject",
+"image": "train/m_rf_wheelchair_01420"
+},
+{
+"sheet": "kept_126.jpg",
+"tile": 5,
+"action": "remove",
+"reason": "text graphic banner ('5 top tips'), tiny subject",
+"image": "train/m_rf_wheelchair_01421"
+},
+{
+"sheet": "kept_128.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "four tiny product listing thumbnails with text",
+"image": "val/c_electric_014"
+},
+{
+"sheet": "kept_131.jpg",
+"tile": 22,
+"action": "remove",
+"reason": "mostly irrelevant; bicycle barely visible at edge",
+"image": "val/m_coco_02427"
+},
+{
+"sheet": "kept_132.jpg",
+"tile": 6,
+"action": "remove",
+"reason": "side-by-side duplicate collage; bicycle boxes on tennis player's legs (no bicycle)",
+"image": "val/m_coco_02510"
+},
+{
+"sheet": "kept_132.jpg",
+"tile": 21,
+"action": "remove",
+"reason": "toy/figurine bicycle next to cup, irrelevant",
+"image": "val/m_coco_02599"
+},
+{
+"sheet": "kept_132.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "hot dog close-up; person box covers food, bicycle barely at edge",
+"image": "val/m_coco_02611"
+},
+{
+"sheet": "kept_133.jpg",
+"tile": 11,
+"action": "remove",
+"reason": "hot dog and bottle; only tiny far objects",
+"image": "val/m_coco_02768"
+},
+{
+"sheet": "kept_133.jpg",
+"tile": 26,
+"action": "remove",
+"reason": "dark night street, bicycle unreadable",
+"image": "val/m_coco_02879"
+},
+{
+"sheet": "kept_134.jpg",
+"tile": 18,
+"action": "remove",
+"reason": "abstract blurry shadow labeled bicycle",
+"image": "val/m_coco_03101"
+},
+{
+"sheet": "kept_134.jpg",
+"tile": 19,
+"action": "remove",
+"reason": "bicycle box on a small picture/postcard on wall",
+"image": "val/m_coco_03102"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03811"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03812"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 16,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03814"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03817"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03827"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03828"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03840"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03842"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03843"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03849"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03854"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03859"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 27,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03863"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03865"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03870"
+},
+{
+"sheet": "kept_138.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03871"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03893"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03898"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03903"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03906"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03908"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03919"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03939"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03941"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03943"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 11,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03953"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03983"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03984"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 15,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_03997"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_coco_04002"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 14,
+"action": "remove",
+"reason": "cat close-up, no usable target",
+"image": "val/m_coco_03987"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 18,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04479"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04481"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04484"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04485"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04488"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04489"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04499"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04501"
+},
+{
+"sheet": "kept_139.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "folding cart has no cart box",
+"image": "val/m_coupang_cart_04506"
+},
+{
+"sheet": "kept_140.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04284"
+},
+{
+"sheet": "kept_140.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04286"
+},
+{
+"sheet": "kept_140.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04309"
+},
+{
+"sheet": "kept_140.jpg",
+"tile": 30,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04326"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 1,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04329"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 2,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04330"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 3,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04346"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04354"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04363"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 8,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04365"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 9,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04377"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04386"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 12,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04392"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 13,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04395"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04402"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 17,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04408"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04420"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04427"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 21,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04439"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 22,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04441"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 23,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04444"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 24,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04449"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04463"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04469"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04473"
+},
+{
+"sheet": "kept_141.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "visible suitcase(s) have no suitcase box",
+"image": "val/m_openimages_04474"
+},
+{
+"sheet": "kept_142.jpg",
+"tile": 16,
+"action": "remove",
+"reason": "moped advertising banner with text, no target",
+"image": "val/m_rf_escooter_00068"
+},
+{
+"sheet": "kept_142.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "motorbike/moped labeled as kick",
+"image": "val/m_rf_escooter_00094"
+},
+{
+"sheet": "kept_142.jpg",
+"tile": 24,
+"action": "remove",
+"reason": "moped advertising banner with text, no target",
+"image": "val/m_rf_escooter_00108"
+},
+{
+"sheet": "kept_143.jpg",
+"tile": 4,
+"action": "fix",
+"reason": "mobility scooter labeled kick (dataset convention is wheelchair)",
+"image": "val/m_rf_escooter_00160"
+},
+{
+"sheet": "kept_143.jpg",
+"tile": 20,
+"action": "fix",
+"reason": "moped labeled as kick",
+"image": "val/m_rf_escooter_00258"
+},
+{
+"sheet": "kept_144.jpg",
+"tile": 9,
+"action": "remove",
+"reason": "RC toy car, irrelevant",
+"image": "val/m_rf_escooter_00368"
+},
+{
+"sheet": "kept_144.jpg",
+"tile": 14,
+"action": "fix",
+"reason": "moped labeled as kick",
+"image": "val/m_rf_escooter_00411"
+},
+{
+"sheet": "kept_144.jpg",
+"tile": 19,
+"action": "fix",
+"reason": "hoverboards labeled kick instead of balance",
+"image": "val/m_rf_escooter_00431"
+},
+{
+"sheet": "kept_144.jpg",
+"tile": 28,
+"action": "fix",
+"reason": "person box placed on scooter handlebar, no person",
+"image": "val/m_rf_escooter_00483"
+},
+{
+"sheet": "kept_145.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "row of overlapping rental e-scooters (crowded)",
+"image": "val/m_rf_escooter_00493"
+},
+{
+"sheet": "kept_145.jpg",
+"tile": 10,
+"action": "fix",
+"reason": "Vespa-style moped labeled as kick",
+"image": "val/m_rf_escooter_00535"
+},
+{
+"sheet": "kept_150.jpg",
+"tile": 2,
+"action": "remove",
+"reason": "AI-generated cartoonish Santa image",
+"image": "val/m_rf_mobility_02272"
+},
+{
+"sheet": "kept_151.jpg",
+"tile": 17,
+"action": "remove",
+"reason": "document/paper page with text and figures",
+"image": "val/m_rf_wheelchair_00697"
+},
+{
+"sheet": "kept_151.jpg",
+"tile": 29,
+"action": "fix",
+"reason": "woman riding bicycle has no bicycle box",
+"image": "val/m_rf_wheelchair_00750"
+},
+{
+"sheet": "kept_152.jpg",
+"tile": 5,
+"action": "fix",
+"reason": "woman riding bicycle has no bicycle box",
+"image": "val/m_rf_wheelchair_00772"
+},
+{
+"sheet": "kept_152.jpg",
+"tile": 6,
+"action": "fix",
+"reason": "woman riding bicycle has no bicycle box",
+"image": "val/m_rf_wheelchair_00773"
+},
+{
+"sheet": "kept_152.jpg",
+"tile": 7,
+"action": "fix",
+"reason": "woman riding bicycle has no bicycle box",
+"image": "val/m_rf_wheelchair_00774"
+},
+{
+"sheet": "kept_155.jpg",
+"tile": 25,
+"action": "fix",
+"reason": "woman riding bicycle has no bicycle box",
+"image": "val/m_rf_wheelchair_01303"
+},
+{
+"sheet": "kept_155.jpg",
+"tile": 26,
+"action": "fix",
+"reason": "woman riding bicycle has no bicycle box",
+"image": "val/m_rf_wheelchair_01304"
+},
+{
+"sheet": "removed_001.jpg",
+"tile": 5,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03165|tiny"
+},
+{
+"sheet": "removed_001.jpg",
+"tile": 6,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03435|tiny"
+},
+{
+"sheet": "removed_001.jpg",
+"tile": 8,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_mobility_02344|tiny"
+},
+{
+"sheet": "removed_001.jpg",
+"tile": 10,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03884|tiny"
+},
+{
+"sheet": "removed_001.jpg",
+"tile": 13,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03630|tiny"
+},
+{
+"sheet": "removed_001.jpg",
+"tile": 27,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_wheelchair_01426|tiny"
+},
+{
+"sheet": "removed_001.jpg",
+"tile": 29,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "val/m_coco_02446|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 1,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "val/m_rf_escooter_00412|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 4,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03701|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 5,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03363|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 19,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03664|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 20,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_mobility_02245|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 21,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "val/m_coco_03130|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 24,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "val/m_rf_escooter_00463|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 27,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_mobility_01550|tiny"
+},
+{
+"sheet": "removed_002.jpg",
+"tile": 28,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_openimages_04256|tiny"
+},
+{
+"sheet": "removed_003.jpg",
+"tile": 13,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03791|tiny"
+},
+{
+"sheet": "removed_003.jpg",
+"tile": 16,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03755|tiny"
+},
+{
+"sheet": "removed_003.jpg",
+"tile": 22,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_escooter_00504|tiny"
+},
+{
+"sheet": "removed_003.jpg",
+"tile": 23,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_mobility_01866|tiny"
+},
+{
+"sheet": "removed_004.jpg",
+"tile": 3,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03307|tiny"
+},
+{
+"sheet": "removed_004.jpg",
+"tile": 4,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "val/m_coco_02663|tiny"
+},
+{
+"sheet": "removed_004.jpg",
+"tile": 6,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_02906|tiny"
+},
+{
+"sheet": "removed_004.jpg",
+"tile": 7,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_coco_03304|tiny"
+},
+{
+"sheet": "removed_004.jpg",
+"tile": 10,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_mobility_02076|tiny"
+},
+{
+"sheet": "removed_004.jpg",
+"tile": 23,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "val/m_coco_03505|tiny"
+},
+{
+"sheet": "removed_004.jpg",
+"tile": 26,
+"action": "restore",
+"reason": "clean main-subject example; only tiny background people/objects",
+"image": "train/m_rf_mobility_01890|tiny"
+}
+]

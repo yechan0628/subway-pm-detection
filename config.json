@@ -1,5 +1,21 @@
 {
-  "num_classes": 3,
-  "score_threshold": 0.25,
-  "nms_threshold": 0.45
+  "num_classes": 9,
+  "score_threshold": 0.55,
+  "nms_threshold": 0.45,
+  "bicycle_rule": {
+    "line": "서울교통공사 1~8호선",
+    "allow_weekend": true,
+    "allow_holiday": true,
+    "allow_weekday_hours": null
+  },
+  "extra_holidays": [],
+  "removed_holidays": [],
+  "vote": {
+    "N": 12,
+    "M": 8,
+    "iou": 0.2,
+    "max_miss": 15,
+    "cooldown_sec": 30,
+    "edge_margin": 0.02
+  }
 }

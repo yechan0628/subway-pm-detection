@@ -1,0 +1,12 @@
+# 비밀값: 텔레그램 토큰·디스코드 웹훅은 절대 올리지 않는다
+alert.env
+
+# 데이터·영상·보정 사진 (저작권·용량 때문에 저장소에 넣지 않음)
+calibration_images/
+*.mp4
+datasets/
+
+__pycache__/
+*.pyc
+.venv/
+output/

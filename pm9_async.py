@@ -176,8 +176,8 @@ class VoteTracker:
         for i, b in enumerate(boxes):
             if ids[i] is None:
                 tid = self.next_id; self.next_id += 1
-                self.tracks[tid] = {"box": b, "hist": deque(maxlen=self.n), "miss": 0,
-                                    "confirmed": None, "alerted": set(), "ebike": None}
+                self.tracks[tid] = {"box": b, "hist": deque(maxlen=self.n), "names": deque(maxlen=self.n),
+                                    "miss": 0, "confirmed": None, "alerted": set(), "ebike": None}
                 ids[i] = tid
             self.tracks[ids[i]]["box"] = b
             self.tracks[ids[i]]["miss"] = 0
@@ -187,6 +187,12 @@ class VoteTracker:
                 if self.tracks[tid]["miss"] > self.max_miss:
                     del self.tracks[tid]
         return ids
+
+    def name_vote(self, tid, name):
+        """이번 프레임 이름을 넣고, 최근 N프레임에서 가장 많이 나온 이름을 돌려준다 (이름 흔들림 방지)."""
+        names = self.tracks[tid]["names"]
+        names.append(name)
+        return max(set(names), key=lambda n: (sum(1 for x in names if x == n), n == name))
 
     def vote(self, tid, level):
         """이번 프레임 판정을 넣고, 확정 판정(없으면 None)과 득표 수를 돌려준다."""
@@ -210,7 +216,7 @@ class PMVisualizer:
         self.cooldown = v.get("cooldown_sec", 30)
         self.edge = v.get("edge_margin", 0.02)    # 화면 테두리에 닿은(잘려 보이는) 박스는 판정 보류   # 같은 기기 종류·같은 판정 알림은 이 시간 안에 다시 보내지 않음
         self._last_alert = {}
-        self.ebike = EbikeClassifier(HERE / "ebike_cls.onnx")
+        self.ebike = EbikeClassifier(HERE / "models" / "ebike_cls.onnx")
         self._last_t = None      # 직전 프레임을 그린 시각
         self._fps = 0.0          # 화면에 표시할 FPS (지수이동평균)
 
@@ -292,6 +298,7 @@ class PMVisualizer:
         for name, conf, (x1, y1, x2, y2) in [d for d in dets if d[0] == "person"]:
             cv2.rectangle(out, (x1, y1), (x2, y2), COLOR[NORMAL], 1)
         for (name, conf, (x1, y1, x2, y2)), tid in zip(dev, ids):
+            shown = self.tracker.name_vote(tid, name)   # 표시·알림용 이름은 최근 N프레임 다수결 (판정은 프레임별 이름으로)
             mx, my = self.edge * W, self.edge * H
             # 아래쪽은 제외: 다가오는 사람의 발밑·끌고 오는 기기는 아래 끝에 걸치기 쉬움
             at_edge = self.edge > 0 and (x1 <= mx or y1 <= my or x2 >= W - 1 - mx)
@@ -315,15 +322,15 @@ class PMVisualizer:
                     self._dashed_rect(out, (x1, y1), (x2, y2), color)
                 else:
                     cv2.rectangle(out, (x1, y1), (x2, y2), color, 2)
-                label = f"#{tid} {text} {conf:.2f} [{confirmed}]"
+                label = f"#{tid} {(shown if text == name else text)} {conf:.2f} [{confirmed}]"
                 t = self.tracker.tracks[tid]
                 if confirmed in (DANGER, CHECK) and confirmed not in t["alerted"]:
                     t["alerted"].add(confirmed)      # 같은 물체·같은 판정은 한 번만
-                    key = (name, confirmed); now = time.time()
+                    key = (shown, confirmed); now = time.time()
                     if now - self._last_alert.get(key, 0) >= self.cooldown:   # 같은 종류 알림 대기 시간
                         self._last_alert[key] = now
                         # 알림 연결 지점: 실제 전송은 alert.py (텔레그램/디스코드는 alert.env 로 선택)
-                        alert.notify(confirmed, text, tid, f"{datetime.datetime.now():%m/%d %H:%M:%S}",
+                        alert.notify(confirmed, text if text != name else shown, tid, f"{datetime.datetime.now():%m/%d %H:%M:%S}",
                                      image, (x1, y1, x2, y2))
             (tw, th), _ = cv2.getTextSize(label, cv2.FONT_HERSHEY_SIMPLEX, 0.5, 1)
             ly = y1 - 6 if y1 - 6 > th else y1 + th + 6

@@ -1,0 +1,7510 @@
+[
+{
+"split": "train",
+"name": "m_coco_03383",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03383.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03383.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02829",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02829.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02829.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03429",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03429.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03429.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04372",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04372.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04372.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02880",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02880.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02880.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02521",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02521.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02521.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04263",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04263.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04263.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00145",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00145.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00145.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02930",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02930.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02930.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02501",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02501.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02501.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04063",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04063.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04063.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03392",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03392.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03392.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00319",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00319.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00319.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02664",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02664.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02664.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03664",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03664.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03664.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03150",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03150.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03150.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02841",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02841.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02841.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04129",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04129.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04129.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03407",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03407.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03407.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03273",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03273.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03273.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03994",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03994.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03994.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02440",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02440.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02440.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04115",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04115.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04115.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03579",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03579.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03579.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04337",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04337.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04337.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02918",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02918.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02918.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02634",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02634.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02634.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01477",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01477.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01477.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02888",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02888.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02888.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02431",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02431.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02431.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02796",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02796.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02796.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03816",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03816.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03816.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02509",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02509.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02509.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03269",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03269.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03269.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00135",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00135.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00135.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01538",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01538.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01538.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04103",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04103.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04103.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03352",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03352.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03352.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03718",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03718.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03718.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02434",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02434.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02434.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00018",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00018.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00018.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03752",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03752.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03752.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03066",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03066.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03066.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_00844",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_00844.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_00844.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02899",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02899.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02899.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03317",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03317.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03317.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03705",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03705.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03705.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02706",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02706.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02706.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03197",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03197.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03197.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02483",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02483.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02483.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04157",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04157.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04157.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03725",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03725.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03725.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01769",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01769.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01769.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03389",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03389.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03389.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02589",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02589.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02589.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02554",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02554.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02554.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02990",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02990.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02990.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02578",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02578.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02578.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04442",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04442.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04442.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03687",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03687.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03687.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02943",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02943.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02943.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03334",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03334.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03334.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02453",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02453.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02453.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02736",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02736.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02736.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01724",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01724.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01724.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02873",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02873.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02873.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02393",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02393.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02393.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03931",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03931.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03931.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02847",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02847.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02847.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02468",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02468.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02468.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04027",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04027.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04027.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02762",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02762.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02762.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02883",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02883.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02883.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01598",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01598.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01598.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03583",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03583.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03583.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04285",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04285.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04285.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03077",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03077.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03077.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02922",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02922.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02922.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02891",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02891.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02891.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03951",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03951.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03951.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02825",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02825.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02825.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03199",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03199.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03199.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03791",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03791.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03791.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02409",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02409.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02409.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03810",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03810.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03810.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03174",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03174.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03174.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03060",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03060.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03060.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04276",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04276.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04276.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01644",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01644.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01644.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02645",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02645.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02645.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03074",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03074.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03074.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02833",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02833.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02833.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02321",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02321.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02321.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02875",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02875.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02875.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03302",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03302.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03302.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02245",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02245.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02245.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01615",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01615.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01615.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01618",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01618.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01618.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02834",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02834.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02834.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02223",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02223.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02223.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03633",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03633.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03633.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02635",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02635.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02635.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03652",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03652.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03652.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03363",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03363.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03363.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03037",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03037.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03037.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02989",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02989.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02989.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03004",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03004.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03004.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02593",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02593.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02593.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01844",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01844.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01844.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02787",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02787.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02787.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02747",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02747.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02747.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03670",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03670.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03670.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02905",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02905.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02905.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03578",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03578.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03578.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00372",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00372.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00372.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04269",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04269.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04269.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03071",
+"why": [
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03071.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03071.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02098",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02098.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02098.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03168",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03168.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03168.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02836",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02836.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02836.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03138",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03138.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03138.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02620",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02620.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02620.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02117",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02117.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02117.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03038",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03038.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03038.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01493",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01493.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01493.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02861",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02861.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02861.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04198",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04198.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04198.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00504",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00504.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00504.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03202",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03202.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03202.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02029",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02029.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02029.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01805",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01805.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01805.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02755",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02755.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02755.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02301",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02301.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02301.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04078",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04078.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04078.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03454",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03454.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03454.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04149",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04149.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04149.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03080",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03080.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03080.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03494",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03494.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03494.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02525",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02525.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02525.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03699",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03699.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03699.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02929",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02929.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02929.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03492",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03492.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03492.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04436",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04436.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04436.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03566",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03566.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03566.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04112",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04112.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04112.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03461",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03461.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03461.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02781",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02781.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02781.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02491",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02491.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02491.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04056",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04056.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04056.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03041",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03041.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03041.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02445",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02445.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02445.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03124",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03124.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03124.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04039",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04039.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04039.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01967",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01967.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01967.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02850",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02850.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02850.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03330",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03330.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03330.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02473",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02473.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02473.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04137",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04137.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04137.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02651",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02651.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02651.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03412",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03412.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03412.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02804",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02804.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02804.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04219",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04219.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04219.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02502",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02502.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02502.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01847",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01847.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01847.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02492",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02492.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02492.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03726",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03726.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03726.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_01060",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_01060.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_01060.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02915",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02915.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02915.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02752",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02752.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02752.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03666",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03666.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03666.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02659",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02659.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02659.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03634",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03634.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03634.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02753",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02753.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02753.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04262",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04262.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04262.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02828",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02828.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02828.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03577",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03577.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03577.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02039",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02039.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02039.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03545",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03545.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03545.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03489",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03489.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03489.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04051",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04051.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04051.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01955",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01955.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01955.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02811",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02811.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02811.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02622",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02622.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02622.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03284",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03284.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03284.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02739",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02739.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02739.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02761",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02761.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02761.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03575",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03575.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03575.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03730",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03730.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03730.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02851",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02851.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02851.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04218",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04218.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04218.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02681",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02681.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02681.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02631",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02631.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02631.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03376",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03376.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03376.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02076",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02076.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02076.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02907",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02907.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02907.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04036",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04036.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04036.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03293",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03293.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03293.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02939",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02939.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02939.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04251",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04251.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04251.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03748",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03748.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03748.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03645",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03645.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03645.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04145",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04145.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04145.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02608",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02608.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02608.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03766",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03766.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03766.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03053",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03053.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03053.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03561",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03561.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03561.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02561",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02561.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02561.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03262",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03262.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03262.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02683",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02683.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02683.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04102",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04102.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04102.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04361",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04361.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04361.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02221",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02221.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02221.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03034",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03034.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03034.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02435",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02435.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02435.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03379",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03379.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03379.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03069",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03069.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03069.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03822",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03822.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03822.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01639",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01639.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01639.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03823",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03823.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03823.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04076",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04076.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04076.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04370",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04370.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04370.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03258",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03258.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03258.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02545",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02545.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02545.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03879",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03879.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03879.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02143",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02143.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02143.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03689",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03689.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03689.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02882",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02882.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02882.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03589",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03589.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03589.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01521",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01521.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01521.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00307",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00307.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00307.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02216",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02216.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02216.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02034",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02034.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02034.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03617",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03617.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03617.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02282",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02282.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02282.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02134",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02134.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02134.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02737",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02737.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02737.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03400",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03400.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03400.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02926",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02926.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02926.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03609",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03609.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03609.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02372",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02372.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02372.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03780",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03780.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03780.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02946",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02946.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02946.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02803",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02803.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02803.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03981",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03981.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03981.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04272",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04272.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04272.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02775",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02775.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02775.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01686",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01686.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01686.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03304",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03304.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03304.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_01061",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_01061.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_01061.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02649",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02649.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02649.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04252",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04252.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04252.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02969",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02969.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02969.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02793",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02793.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02793.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04035",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04035.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04035.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03024",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03024.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03024.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03911",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03911.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03911.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04061",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04061.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04061.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02203",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02203.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02203.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04254",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04254.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04254.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03584",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03584.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03584.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03084",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03084.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03084.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03325",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03325.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03325.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03462",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03462.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03462.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02782",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02782.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02782.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03227",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03227.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03227.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03165",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03165.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03165.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02661",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02661.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02661.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02394",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02394.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02394.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03452",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03452.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03452.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01475",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01475.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01475.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03493",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03493.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03493.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03881",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03881.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03881.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04101",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04101.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04101.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02477",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02477.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02477.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03365",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03365.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03365.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02776",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02776.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02776.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02900",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02900.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02900.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04015",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04015.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04015.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04375",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04375.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04375.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02524",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02524.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02524.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03268",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03268.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03268.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01699",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01699.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01699.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03032",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03032.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03032.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02448",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02448.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02448.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02568",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02568.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02568.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03611",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03611.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03611.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02682",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02682.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02682.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01467",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01467.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01467.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04249",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04249.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04249.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02991",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02991.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02991.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_00843",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_00843.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_00843.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02091",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02091.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02091.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02540",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02540.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02540.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02555",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02555.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02555.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03743",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03743.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03743.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03283",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03283.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03283.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03480",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03480.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03480.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04347",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04347.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04347.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02972",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02972.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02972.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02194",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02194.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02194.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03348",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03348.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03348.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03447",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03447.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03447.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02471",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02471.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02471.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02983",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02983.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02983.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03602",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03602.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03602.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02783",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02783.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02783.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02355",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02355.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02355.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03236",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03236.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03236.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03878",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03878.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03878.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03734",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03734.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03734.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03884",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03884.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03884.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00552",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00552.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00552.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03713",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03713.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03713.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03517",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03517.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03517.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03677",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03677.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03677.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01786",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01786.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01786.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01846",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01846.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01846.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_01426",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_01426.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_01426.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02984",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02984.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02984.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03608",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03608.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03608.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03646",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03646.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03646.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02718",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02718.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02718.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04307",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04307.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04307.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02999",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02999.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02999.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03050",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03050.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03050.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02486",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02486.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02486.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03600",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03600.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03600.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_01402",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_01402.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_01402.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04017",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04017.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04017.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02197",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02197.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02197.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04080",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04080.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04080.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03243",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03243.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03243.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04139",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04139.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04139.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02074",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02074.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02074.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04212",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04212.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04212.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02248",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02248.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02248.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03516",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03516.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03516.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01999",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01999.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01999.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02731",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02731.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02731.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03292",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03292.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03292.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02658",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02658.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02658.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02976",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02976.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02976.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03065",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03065.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03065.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02463",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02463.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02463.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02332",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02332.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02332.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02908",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02908.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02908.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02955",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02955.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02955.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00085",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00085.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00085.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02617",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02617.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02617.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02411",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02411.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02411.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02532",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02532.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02532.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01559",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01559.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01559.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03852",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03852.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03852.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01988",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01988.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01988.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04144",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04144.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04144.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02408",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02408.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02408.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03772",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03772.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03772.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01981",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01981.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01981.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04268",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04268.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04268.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02862",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02862.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02862.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02726",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02726.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02726.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02488",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02488.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02488.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02584",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02584.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02584.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02527",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02527.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02527.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04217",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04217.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04217.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02934",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02934.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02934.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02512",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02512.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02512.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02523",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02523.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02523.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02860",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02860.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02860.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03175",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03175.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03175.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02774",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02774.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02774.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04279",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04279.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04279.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03023",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03023.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03023.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04118",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04118.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04118.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02021",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02021.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02021.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02784",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02784.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02784.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03048",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03048.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03048.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02917",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02917.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02917.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03989",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03989.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03989.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03033",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03033.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03033.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04108",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04108.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04108.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02462",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02462.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02462.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03327",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03327.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03327.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03206",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03206.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03206.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02293",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02293.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02293.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01843",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01843.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01843.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04205",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04205.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04205.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03040",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03040.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03040.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03364",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03364.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03364.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03824",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03824.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03824.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04100",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04100.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04100.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02644",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02644.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02644.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02921",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02921.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02921.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02199",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02199.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02199.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02935",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02935.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02935.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04110",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04110.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04110.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03441",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03441.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03441.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03305",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03305.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03305.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03104",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03104.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03104.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03496",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03496.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03496.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02419",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02419.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02419.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03416",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03416.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03416.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03025",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03025.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03025.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02202",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02202.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02202.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02942",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02942.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02942.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02253",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02253.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02253.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04438",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04438.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04438.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02081",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02081.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02081.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01596",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01596.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01596.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03190",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03190.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03190.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03378",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03378.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03378.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02353",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02353.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02353.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03397",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03397.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03397.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03711",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03711.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03711.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02344",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02344.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02344.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03576",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03576.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03576.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02596",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02596.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02596.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02957",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02957.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02957.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03456",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03456.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03456.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02911",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02911.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02911.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02666",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02666.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02666.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02859",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02859.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02859.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02713",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02713.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02713.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02530",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02530.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02530.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03690",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03690.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03690.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02415",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02415.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02415.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02810",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02810.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02810.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03616",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03616.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03616.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02947",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02947.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02947.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04428",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04428.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04428.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02740",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02740.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02740.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01496",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01496.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01496.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03049",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03049.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03049.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02556",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02556.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02556.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02564",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02564.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02564.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03156",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03156.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03156.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02919",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02919.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02919.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03560",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03560.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03560.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03510",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03510.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03510.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02633",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02633.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02633.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03453",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03453.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03453.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02592",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02592.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02592.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02968",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02968.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02968.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03964",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03964.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03964.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03440",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03440.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03440.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03295",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03295.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03295.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02543",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02543.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02543.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01608",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01608.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01608.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02893",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02893.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02893.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02623",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02623.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02623.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03088",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03088.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03088.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03254",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03254.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03254.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02708",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02708.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02708.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02692",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02692.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02692.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01979",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01979.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01979.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03021",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03021.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03021.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01857",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01857.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01857.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03975",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03975.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03975.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04071",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04071.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04071.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02702",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02702.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02702.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03232",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03232.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03232.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02757",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02757.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02757.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02971",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02971.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02971.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02559",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02559.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02559.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03183",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03183.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03183.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03286",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03286.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03286.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03793",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03793.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03793.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04462",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04462.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04462.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02914",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02914.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02914.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02615",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02615.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02615.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03744",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03744.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03744.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03195",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03195.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03195.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02956",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02956.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02956.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02806",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02806.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02806.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03998",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03998.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03998.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03733",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03733.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03733.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01605",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01605.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01605.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03333",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03333.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03333.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01885",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01885.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01885.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04033",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04033.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04033.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03204",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03204.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03204.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03177",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03177.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03177.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02746",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02746.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02746.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02139",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02139.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02139.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03152",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03152.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03152.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03136",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03136.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03136.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03387",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03387.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03387.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02279",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02279.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02279.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02579",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02579.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02579.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01510",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01510.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01510.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03663",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03663.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03663.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02823",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02823.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02823.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02807",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02807.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02807.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03411",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03411.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03411.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02490",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02490.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02490.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04176",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04176.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04176.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04334",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04334.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04334.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03769",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03769.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03769.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03425",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03425.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03425.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03993",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03993.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03993.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04097",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04097.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04097.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03755",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03755.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03755.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03501",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03501.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03501.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03151",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03151.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03151.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04029",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04029.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04029.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04256",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04256.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04256.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03127",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03127.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03127.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03351",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03351.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03351.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03178",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03178.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03178.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04150",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04150.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04150.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03114",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03114.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03114.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04194",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04194.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04194.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03012",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03012.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03012.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02717",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02717.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02717.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02247",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02247.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02247.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02562",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02562.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02562.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04135",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04135.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04135.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03010",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03010.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03010.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02742",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02742.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02742.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04382",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04382.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04382.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02973",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02973.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02973.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01796",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01796.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01796.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02970",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02970.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02970.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03435",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03435.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03435.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03572",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03572.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03572.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04294",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04294.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04294.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03180",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03180.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03180.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02196",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02196.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02196.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02567",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02567.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02567.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02237",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02237.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02237.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02818",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02818.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02818.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03614",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03614.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03614.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03683",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03683.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03683.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02271",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02271.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02271.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02903",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02903.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02903.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02719",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02719.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02719.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02808",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02808.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02808.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01890",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01890.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01890.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02667",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02667.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02667.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03062",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03062.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03062.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02256",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02256.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02256.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03132",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03132.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03132.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02283",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02283.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02283.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02777",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02777.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02777.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03005",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03005.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03005.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02817",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02817.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02817.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03237",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03237.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03237.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03539",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03539.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03539.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03980",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03980.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03980.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03737",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03737.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03737.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02205",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02205.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02205.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00116",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00116.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00116.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04287",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04287.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04287.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02966",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02966.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02966.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03017",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03017.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03017.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02765",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02765.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02765.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02585",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02585.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02585.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04455",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04455.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04455.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01900",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01900.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01900.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02821",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02821.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02821.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01866",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01866.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01866.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00450",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00450.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00450.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03540",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03540.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03540.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02191",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02191.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02191.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01894",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01894.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01894.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03007",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03007.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03007.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04068",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04068.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04068.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04020",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04020.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04020.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03524",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03524.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03524.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04044",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04044.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04044.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03449",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03449.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03449.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02788",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02788.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02788.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04313",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04313.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04313.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03701",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03701.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03701.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01674",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01674.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01674.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03083",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03083.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03083.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02886",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02886.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02886.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02428",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02428.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02428.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02484",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02484.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02484.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03803",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03803.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03803.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02451",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02451.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02451.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02381",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02381.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02381.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03059",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03059.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03059.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03131",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03131.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03131.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03047",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_03047.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03047.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02714",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02714.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02714.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02641",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02641.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02641.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02897",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02897.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02897.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04298",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04298.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04298.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02906",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02906.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02906.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02500",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02500.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02500.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02566",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02566.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02566.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02084",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02084.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02084.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02696",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02696.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02696.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02766",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02766.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02766.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04161",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04161.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04161.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04297",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04297.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04297.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03630",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03630.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03630.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02529",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02529.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02529.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02657",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02657.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02657.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04266",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04266.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04266.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04270",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04270.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04270.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02438",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02438.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02438.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02974",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02974.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02974.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03054",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03054.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03054.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02006",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02006.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02006.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03678",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03678.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03678.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01634",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01634.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01634.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03393",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03393.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03393.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03095",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03095.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03095.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03307",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03307.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03307.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02352",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02352.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02352.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03163",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03163.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03163.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03618",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03618.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03618.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03580",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03580.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03580.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04366",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04366.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04366.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02643",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02643.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02643.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01854",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01854.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01854.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03229",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03229.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03229.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02928",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02928.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02928.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04138",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04138.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04138.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03637",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03637.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03637.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03786",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03786.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03786.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04054",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04054.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04054.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03674",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03674.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03674.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02962",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02962.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02962.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01550",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01550.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01550.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03875",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03875.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03875.txt"
+},
+{
+"split": "train",
+"name": "m_rf_escooter_00460",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_escooter_00460.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_escooter_00460.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04075",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04075.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04075.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02735",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02735.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02735.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03011",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_03011.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03011.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02294",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02294.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02294.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03357",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03357.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03357.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_00617",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_00617.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_00617.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04133",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04133.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04133.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03571",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03571.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03571.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02913",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02913.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02913.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02676",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02676.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02676.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03720",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03720.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03720.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02816",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02816.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02816.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03846",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03846.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03846.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03265",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03265.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03265.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02677",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02677.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02677.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03176",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03176.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03176.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03753",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03753.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03753.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03144",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03144.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03144.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02414",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02414.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02414.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04052",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04052.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04052.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04013",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04013.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04013.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03626",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03626.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03626.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03553",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03553.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03553.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03556",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03556.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03556.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03768",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03768.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03768.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02015",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02015.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02015.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04221",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04221.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04221.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03850",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03850.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03850.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02853",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02853.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02853.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02694",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02694.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02694.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02541",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_02541.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02541.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03105",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03105.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03105.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02992",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/train/coco_02992.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02992.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03554",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03554.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03554.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03191",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03191.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03191.txt"
+},
+{
+"split": "train",
+"name": "m_openimages_04023",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/openimages_04023.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_openimages_04023.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03201",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03201.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03201.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_02003",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_02003.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_02003.txt"
+},
+{
+"split": "train",
+"name": "m_rf_mobility_01700",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_mobility_01700.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_mobility_01700.txt"
+},
+{
+"split": "train",
+"name": "m_rf_wheelchair_01128",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/rf_wheelchair_01128.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_rf_wheelchair_01128.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03935",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03935.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03935.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03055",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03055.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03055.txt"
+},
+{
+"split": "train",
+"name": "m_coco_03923",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/train/coco_03923.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_03923.txt"
+},
+{
+"split": "train",
+"name": "m_coco_02698",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/train/coco_02698.jpg",
+"lbl": "~/datasets/pm_9cls/labels/train/m_coco_02698.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03008",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03008.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03008.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01802",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01802.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01802.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01781",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01781.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01781.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04126",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04126.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04126.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03026",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03026.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03026.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02958",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02958.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02958.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03408",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03408.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03408.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02669",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02669.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02669.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02931",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02931.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02931.txt"
+},
+{
+"split": "val",
+"name": "m_rf_wheelchair_01018",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_wheelchair_01018.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_wheelchair_01018.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03650",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03650.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03650.txt"
+},
+{
+"split": "val",
+"name": "m_rf_escooter_00463",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_escooter_00463.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_escooter_00463.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04258",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04258.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04258.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03000",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03000.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03000.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02865",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02865.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02865.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04257",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04257.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04257.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02952",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/val/coco_02952.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02952.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02950",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02950.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02950.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04328",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04328.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04328.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_02333",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_02333.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_02333.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02517",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02517.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02517.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02551",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02551.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02551.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02479",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02479.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02479.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03093",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03093.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03093.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03036",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_03036.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03036.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02960",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02960.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02960.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02465",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02465.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02465.txt"
+},
+{
+"split": "val",
+"name": "m_rf_escooter_00412",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_escooter_00412.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_escooter_00412.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03013",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_03013.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03013.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03654",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03654.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03654.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03458",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03458.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03458.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02690",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02690.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02690.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02778",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/val/coco_02778.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02778.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03562",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03562.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03562.txt"
+},
+{
+"split": "val",
+"name": "m_rf_escooter_00456",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_escooter_00456.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_escooter_00456.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03957",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03957.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03957.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02603",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02603.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02603.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02801",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02801.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02801.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04275",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04275.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04275.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02436",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02436.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02436.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02478",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02478.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02478.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04225",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04225.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04225.txt"
+},
+{
+"split": "val",
+"name": "m_coco_04007",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_04007.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_04007.txt"
+},
+{
+"split": "val",
+"name": "m_rf_escooter_00062",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_escooter_00062.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_escooter_00062.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02978",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02978.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02978.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02963",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02963.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02963.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04271",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04271.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04271.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03167",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03167.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03167.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02842",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02842.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02842.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02583",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02583.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02583.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_02281",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_02281.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_02281.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02809",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/val/coco_02809.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02809.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03778",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03778.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03778.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02738",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02738.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02738.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02533",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02533.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02533.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02449",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02449.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02449.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02894",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02894.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02894.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04106",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04106.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04106.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01840",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01840.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01840.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02759",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02759.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02759.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_02260",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_02260.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_02260.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02795",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/val/coco_02795.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02795.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03413",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03413.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03413.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03130",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03130.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03130.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03073",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_03073.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03073.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03498",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03498.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03498.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03776",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03776.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03776.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03505",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03505.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03505.txt"
+},
+{
+"split": "val",
+"name": "m_coco_04001",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_04001.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_04001.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03207",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03207.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03207.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04152",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04152.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04152.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02458",
+"why": [
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/val/coco_02458.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02458.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02422",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02422.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02422.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03415",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03415.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03415.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02446",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02446.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02446.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03434",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03434.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03434.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02639",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02639.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02639.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04014",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04014.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04014.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03509",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03509.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03509.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02624",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02624.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02624.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04446",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04446.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04446.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01904",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01904.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01904.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02763",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/val/coco_02763.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02763.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03315",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03315.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03315.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03231",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03231.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03231.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03294",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03294.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03294.txt"
+},
+{
+"split": "val",
+"name": "m_coco_04003",
+"why": [
+"tiny",
+"bike_overlap"
+],
+"img": "~/다운로드/merged/images/val/coco_04003.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_04003.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01564",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01564.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01564.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01731",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01731.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01731.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04245",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04245.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04245.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02951",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02951.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02951.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03697",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03697.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03697.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03764",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03764.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03764.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04055",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04055.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04055.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02600",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02600.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02600.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03417",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_03417.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03417.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02819",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02819.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02819.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02744",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02744.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02744.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03765",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_03765.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03765.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01976",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01976.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01976.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02820",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02820.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02820.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04477",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04477.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04477.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04026",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04026.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04026.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03471",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03471.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03471.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02654",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02654.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02654.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02505",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02505.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02505.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02965",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02965.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02965.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03362",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03362.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03362.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_02366",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_02366.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_02366.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02832",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02832.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02832.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02996",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02996.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02996.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03079",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_03079.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03079.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01649",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01649.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01649.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04084",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04084.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04084.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01958",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01958.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01958.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03356",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03356.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03356.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03402",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03402.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03402.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02565",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02565.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02565.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03067",
+"why": [
+"tiny",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_03067.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03067.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01702",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01702.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01702.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04012",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04012.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04012.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04147",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04147.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04147.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02410",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02410.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02410.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_01662",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_01662.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_01662.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02791",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02791.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02791.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04396",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04396.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04396.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04031",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04031.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04031.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03873",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03873.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03873.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02508",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02508.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02508.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02680",
+"why": [
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02680.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02680.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03099",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03099.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03099.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03659",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03659.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03659.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03139",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03139.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03139.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03829",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03829.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03829.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02673",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02673.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02673.txt"
+},
+{
+"split": "val",
+"name": "m_openimages_04288",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/openimages_04288.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_openimages_04288.txt"
+},
+{
+"split": "val",
+"name": "m_coco_03220",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_03220.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_03220.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02701",
+"why": [
+"tiny",
+"bike_overlap",
+"bike_4plus"
+],
+"img": "~/다운로드/merged/images/val/coco_02701.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02701.txt"
+},
+{
+"split": "val",
+"name": "m_rf_mobility_02111",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/rf_mobility_02111.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_rf_mobility_02111.txt"
+},
+{
+"split": "val",
+"name": "m_coco_02663",
+"why": [
+"tiny"
+],
+"img": "~/다운로드/merged/images/val/coco_02663.jpg",
+"lbl": "~/datasets/pm_9cls/labels/val/m_coco_02663.txt"
+}
+]

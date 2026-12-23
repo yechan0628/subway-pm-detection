@@ -96,7 +96,8 @@ def _worker(text, jpg):
 
 def notify(level, device, track_id, time_str, image=None, box=None):
     """level: DANGER/CHECK, device: kickboard 등, image: 원본 프레임(BGR), box: (x1,y1,x2,y2)"""
-    text = (f"{LEVEL_KO.get(level, level)} · {DEVICE_KO.get(device.split()[0], device)}\n"
+    guess = DEVICE_KO.get(device.split()[0], device)
+    text = (f"{LEVEL_KO.get(level, level)} · 이동장치 감지 ({guess} 추정)\n"
             f"{time_str} · {PLACE} · 추적 #{track_id}")
     print(f"[ALERT] {text.replace(chr(10), ' | ')}", flush=True)
     if BACKEND not in SENDERS:
